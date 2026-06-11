@@ -1,0 +1,501 @@
+Patient_ID,Patient_Name,Age,Gender,Blood_Group,Department,Doctor_Name,Diagnosis,Admission_Date,Discharge_Date,Length_of_Stay,Admission_Type,Ward_Type,Insurance_Type,Daily_Rate,Medicine_Cost,Lab_Cost,Procedure_Cost,Total_Bill,Discharge_Status
+PID0001,Patient_0001,8,Male,AB+,Pediatrics,Dr. Verma,Cancer,2023-10-17,2023-10-21,4,Emergency,General,CGHS,2643,12566,1039,44348,68525,Transferred
+PID0002,Patient_0002,82,Female,B-,Cardiology,Dr. Iyer,Cancer,2022-08-27,2022-09-13,17,Elective,Day Care,Private,7365,11147,5945,35713,178010,Recovered
+PID0003,Patient_0003,59,Male,AB+,Emergency,Dr. Singh,Stroke,2022-06-13,2022-07-06,23,Emergency,Private,Private,3263,13009,2957,6698,97713,Follow-up Required
+PID0004,Patient_0004,10,Female,B-,Radiology,Dr. Iyer,Fracture,2022-09-28,2022-10-24,26,Referral,General,CGHS,4600,1791,4722,19213,145326,Transferred
+PID0005,Patient_0005,34,Male,O-,Orthopedics,Dr. Reddy,Pneumonia,2022-10-24,2022-10-27,3,Elective,Semi-Private,Private,5214,10915,7033,23909,57499,Recovered
+PID0006,Patient_0006,26,Male,O-,ICU,Dr. Verma,Stroke,2023-09-16,2023-10-07,21,Emergency,Semi-Private,CGHS,5286,6716,2411,41943,162076,AMA
+PID0007,Patient_0007,13,Female,B+,Oncology,Dr. Das,Appendicitis,2023-02-15,2023-02-24,9,Elective,Semi-Private,ESI,3241,11238,4289,25928,70624,Follow-up Required
+PID0008,Patient_0008,79,Female,A-,General Surgery,Dr. Das,Diabetes,2023-07-06,2023-07-15,9,Emergency,General,ESI,4465,4093,1333,33392,79003,Transferred
+PID0009,Patient_0009,81,Male,A-,Orthopedics,Dr. Reddy,Diabetes,2023-11-28,2023-12-12,14,Referral,Day Care,Private,6381,8168,4534,16476,118512,AMA
+PID0010,Patient_0010,60,Male,A-,Neurology,Dr. Nair,Hypertension,2022-04-25,2022-05-05,10,Referral,Private,Ayushman Bharat,7415,14849,6095,17261,112355,Follow-up Required
+PID0011,Patient_0011,52,Male,A-,Neurology,Dr. Iyer,Asthma,2022-07-23,2022-07-28,5,Elective,Private,ESI,1504,10313,2855,32021,52709,Recovered
+PID0012,Patient_0012,77,Male,AB-,Orthopedics,Dr. Patel,Migraine,2022-09-04,2022-10-03,29,Referral,Semi-Private,Private,2066,12961,4563,8241,85679,Follow-up Required
+PID0013,Patient_0013,32,Female,AB-,ICU,Dr. Verma,Pneumonia,2023-09-14,2023-09-28,14,Emergency,Semi-Private,ESI,4768,11504,5523,24472,108251,Recovered
+PID0014,Patient_0014,80,Male,B-,ICU,Dr. Verma,Arthritis,2022-12-13,2022-12-14,1,Emergency,General,Private,3304,617,781,46389,51091,Recovered
+PID0015,Patient_0015,40,Female,B-,Radiology,Dr. Verma,Asthma,2023-06-11,2023-06-19,8,Elective,ICU,ESI,2583,12351,7863,37423,78301,Recovered
+PID0016,Patient_0016,60,Male,A+,Emergency,Dr. Reddy,Diabetes,2022-04-10,2022-05-02,22,Elective,Private,CGHS,5325,14653,6172,3550,141525,Transferred
+PID0017,Patient_0017,73,Male,AB-,Radiology,Dr. Mehta,Diabetes,2022-07-16,2022-07-23,7,Referral,General,CGHS,3003,5063,3989,16371,46444,Follow-up Required
+PID0018,Patient_0018,35,Male,B+,Neurology,Dr. Reddy,Migraine,2022-01-16,2022-01-19,3,Elective,General,Self-pay,5443,4002,7283,26282,53896,AMA
+PID0019,Patient_0019,59,Male,O-,ICU,Dr. Nair,Stroke,2023-04-11,2023-04-21,10,Emergency,General,Ayushman Bharat,3055,5361,1983,3832,41726,Deceased
+PID0020,Patient_0020,72,Male,B-,Neurology,Dr. Sharma,Asthma,2023-05-30,2023-06-29,30,Elective,General,Ayushman Bharat,2156,14448,1722,4490,85340,Transferred
+PID0021,Patient_0021,10,Female,O+,Dermatology,Dr. Patel,Diabetes,2023-08-16,2023-09-05,20,Emergency,Private,ESI,6885,10062,4830,34261,186853,AMA
+PID0022,Patient_0022,43,Male,A-,Radiology,Dr. Gupta,Fracture,2023-02-10,2023-02-15,5,Referral,Semi-Private,Ayushman Bharat,1576,8008,5288,36896,58072,AMA
+PID0023,Patient_0023,49,Female,A+,Orthopedics,Dr. Verma,Appendicitis,2022-05-16,2022-06-15,30,Referral,Day Care,Private,3834,3084,3789,35600,157493,Recovered
+PID0024,Patient_0024,19,Female,B-,Orthopedics,Dr. Iyer,Stroke,2022-05-18,2022-05-27,9,Referral,Private,Ayushman Bharat,3731,5116,5154,13803,57652,Deceased
+PID0025,Patient_0025,11,Female,B+,Orthopedics,Dr. Reddy,Pneumonia,2022-09-15,2022-10-14,29,Referral,ICU,Ayushman Bharat,1861,558,2932,8573,66032,Deceased
+PID0026,Patient_0026,19,Male,AB+,Orthopedics,Dr. Mehta,Asthma,2023-07-29,2023-07-30,1,Emergency,General,Private,1795,14174,3224,38175,57368,AMA
+PID0027,Patient_0027,50,Male,B-,Oncology,Dr. Verma,Fracture,2022-02-10,2022-03-11,29,Emergency,Semi-Private,Self-pay,4397,13281,4786,26632,172212,Recovered
+PID0028,Patient_0028,47,Female,A+,General Surgery,Dr. Verma,Pneumonia,2022-07-03,2022-07-27,24,Elective,Semi-Private,ESI,2804,13400,5944,7084,93724,Deceased
+PID0029,Patient_0029,34,Female,O-,Oncology,Dr. Sharma,Cancer,2022-12-25,2023-01-04,10,Referral,Day Care,Self-pay,4764,5878,2482,4549,60549,Follow-up Required
+PID0030,Patient_0030,19,Female,O-,Pediatrics,Dr. Mehta,Arthritis,2022-12-06,2022-12-07,1,Referral,Private,Self-pay,3674,1126,1088,39096,44984,Follow-up Required
+PID0031,Patient_0031,54,Male,O-,Dermatology,Dr. Verma,Pneumonia,2023-06-08,2023-06-12,4,Elective,General,Private,1863,12112,3772,110,23446,Follow-up Required
+PID0032,Patient_0032,20,Female,B+,Pediatrics,Dr. Iyer,Pneumonia,2022-11-18,2022-12-10,22,Emergency,ICU,Self-pay,6963,7191,2872,26371,189620,Transferred
+PID0033,Patient_0033,43,Female,AB-,General Surgery,Dr. Iyer,Hypertension,2023-09-23,2023-10-12,19,Elective,ICU,ESI,3989,5200,1921,28173,111085,Follow-up Required
+PID0034,Patient_0034,26,Male,B-,Orthopedics,Dr. Singh,Asthma,2023-04-30,2023-05-26,26,Referral,Private,ESI,6938,10870,5272,21966,218496,Transferred
+PID0035,Patient_0035,10,Male,AB+,Oncology,Dr. Nair,Arthritis,2022-05-31,2022-06-01,1,Elective,ICU,ESI,7795,1693,3930,27160,40578,Transferred
+PID0036,Patient_0036,5,Female,A+,Orthopedics,Dr. Reddy,Cancer,2023-11-03,2023-11-26,23,Referral,Semi-Private,CGHS,2940,13674,5900,33944,121138,Deceased
+PID0037,Patient_0037,64,Female,AB-,ICU,Dr. Iyer,Arthritis,2022-05-17,2022-06-12,26,Emergency,ICU,Self-pay,4099,12874,7502,29004,155954,AMA
+PID0038,Patient_0038,40,Female,B-,ICU,Dr. Nair,Cancer,2022-09-11,2022-10-08,27,Elective,Private,Private,3749,7706,834,46762,156525,Follow-up Required
+PID0039,Patient_0039,24,Female,O-,Oncology,Dr. Reddy,Stroke,2022-03-24,2022-03-29,5,Referral,ICU,Self-pay,7286,4005,726,27188,68349,Recovered
+PID0040,Patient_0040,58,Male,O-,General Surgery,Dr. Das,Hypertension,2022-07-31,2022-08-27,27,Elective,ICU,Self-pay,7771,9932,3316,31259,254324,Follow-up Required
+PID0041,Patient_0041,82,Female,O-,Oncology,Dr. Nair,Cancer,2023-07-14,2023-08-09,26,Referral,ICU,ESI,3735,7640,4178,1902,110830,Deceased
+PID0042,Patient_0042,73,Female,B+,Cardiology,Dr. Reddy,Arthritis,2022-05-11,2022-05-31,20,Elective,Semi-Private,CGHS,6123,11362,422,5501,139745,AMA
+PID0043,Patient_0043,32,Female,O+,Radiology,Dr. Gupta,Appendicitis,2023-01-24,2023-02-04,11,Emergency,ICU,CGHS,7735,14912,3305,18235,121537,Follow-up Required
+PID0044,Patient_0044,33,Male,B-,Orthopedics,Dr. Sharma,Hypertension,2022-02-23,2022-03-07,12,Emergency,ICU,CGHS,3525,3766,7074,1335,54475,Follow-up Required
+PID0045,Patient_0045,37,Male,O+,Emergency,Dr. Mehta,Arthritis,2022-08-12,2022-08-27,15,Emergency,Day Care,CGHS,6474,12754,6084,7506,123454,AMA
+PID0046,Patient_0046,53,Male,A-,General Surgery,Dr. Verma,Fracture,2023-08-13,2023-09-04,22,Referral,Private,Ayushman Bharat,6350,11815,7004,41106,199625,Recovered
+PID0047,Patient_0047,10,Female,A+,Emergency,Dr. Iyer,Diabetes,2023-08-03,2023-08-29,26,Elective,ICU,CGHS,6919,6571,764,33158,220387,Deceased
+PID0048,Patient_0048,63,Female,AB-,Neurology,Dr. Reddy,Stroke,2023-01-06,2023-01-27,21,Elective,Day Care,Private,7511,9048,5528,17700,190007,AMA
+PID0049,Patient_0049,16,Female,O-,Pediatrics,Dr. Nair,Cancer,2022-09-09,2022-10-06,27,Emergency,ICU,Private,7647,8113,4868,39998,259448,Transferred
+PID0050,Patient_0050,50,Male,B-,Pediatrics,Dr. Gupta,Pneumonia,2023-05-15,2023-05-22,7,Emergency,Semi-Private,Self-pay,6383,11988,7409,18105,82183,Deceased
+PID0051,Patient_0051,35,Male,AB+,Radiology,Dr. Nair,Migraine,2023-07-23,2023-08-17,25,Referral,Semi-Private,Private,7995,782,962,19283,220902,Follow-up Required
+PID0052,Patient_0052,75,Female,O+,ICU,Dr. Gupta,Diabetes,2023-01-13,2023-01-29,16,Elective,Private,ESI,7610,9517,2909,23056,157242,Recovered
+PID0053,Patient_0053,20,Female,A-,ICU,Dr. Mehta,Cancer,2022-07-17,2022-07-28,11,Emergency,Private,ESI,3272,12601,4166,18120,70879,AMA
+PID0054,Patient_0054,6,Male,AB-,ICU,Dr. Mehta,Pneumonia,2022-07-03,2022-07-13,10,Emergency,General,Ayushman Bharat,1872,1393,4733,19145,43991,AMA
+PID0055,Patient_0055,61,Male,AB+,Emergency,Dr. Mehta,Hypertension,2023-04-26,2023-05-12,16,Elective,General,Ayushman Bharat,3568,14618,4113,7476,83295,Recovered
+PID0056,Patient_0056,77,Male,AB+,Pediatrics,Dr. Patel,Cancer,2022-06-05,2022-06-10,5,Elective,ICU,Private,2470,9643,6462,27274,55729,Follow-up Required
+PID0057,Patient_0057,77,Male,B-,Dermatology,Dr. Sharma,Arthritis,2023-03-16,2023-03-26,10,Elective,General,ESI,7562,2125,7962,49986,135693,Transferred
+PID0058,Patient_0058,14,Female,A+,Neurology,Dr. Sharma,Diabetes,2022-06-27,2022-07-15,18,Emergency,Private,Private,5190,11794,5064,30796,141074,Deceased
+PID0059,Patient_0059,34,Male,O+,Pediatrics,Dr. Das,Cancer,2022-03-14,2022-04-05,22,Emergency,General,CGHS,4982,2380,4661,14733,131378,Transferred
+PID0060,Patient_0060,77,Female,O+,Pediatrics,Dr. Nair,Fracture,2022-11-11,2022-12-01,20,Referral,Day Care,Self-pay,5339,11783,2691,45857,167111,Deceased
+PID0061,Patient_0061,10,Male,O+,General Surgery,Dr. Gupta,Arthritis,2022-03-24,2022-04-13,20,Referral,General,ESI,3551,923,948,15002,87893,Deceased
+PID0062,Patient_0062,61,Male,AB-,Pediatrics,Dr. Mehta,Arthritis,2023-06-16,2023-07-07,21,Elective,ICU,Private,5070,10900,6870,32225,156465,AMA
+PID0063,Patient_0063,25,Male,AB-,Emergency,Dr. Reddy,Migraine,2023-11-18,2023-11-22,4,Emergency,Private,Private,3861,11355,7943,26244,60986,AMA
+PID0064,Patient_0064,56,Female,AB-,ICU,Dr. Sharma,Asthma,2022-04-29,2022-05-24,25,Referral,ICU,CGHS,5284,7270,644,12293,152307,Transferred
+PID0065,Patient_0065,21,Male,B+,Pediatrics,Dr. Nair,Migraine,2022-10-01,2022-10-19,18,Elective,Day Care,CGHS,2494,972,5361,39903,91128,Follow-up Required
+PID0066,Patient_0066,33,Female,O+,Orthopedics,Dr. Nair,Fracture,2023-02-22,2023-02-25,3,Elective,ICU,Self-pay,6806,14133,1461,32661,68673,Transferred
+PID0067,Patient_0067,23,Male,O+,General Surgery,Dr. Verma,Arthritis,2023-04-13,2023-05-01,18,Elective,Private,Ayushman Bharat,5663,12727,7403,8946,131010,AMA
+PID0068,Patient_0068,43,Female,O-,Dermatology,Dr. Das,Migraine,2022-01-03,2022-01-13,10,Referral,Day Care,Self-pay,2717,7816,4612,31741,71339,Deceased
+PID0069,Patient_0069,29,Male,O-,Oncology,Dr. Das,Diabetes,2022-11-26,2022-12-24,28,Referral,ICU,Self-pay,3413,14524,6553,26920,143561,Deceased
+PID0070,Patient_0070,24,Female,A-,Radiology,Dr. Sharma,Stroke,2023-11-11,2023-12-07,26,Referral,ICU,CGHS,5614,10169,2919,6577,165629,Transferred
+PID0071,Patient_0071,24,Male,O-,Orthopedics,Dr. Nair,Pneumonia,2023-02-24,2023-03-24,28,Referral,Day Care,Self-pay,4273,10711,5874,26049,162278,AMA
+PID0072,Patient_0072,67,Female,B-,ICU,Dr. Sharma,Arthritis,2023-10-04,2023-10-27,23,Referral,General,Self-pay,2060,4346,5370,44852,101948,Recovered
+PID0073,Patient_0073,17,Female,O-,Radiology,Dr. Mehta,Pneumonia,2023-10-11,2023-11-03,23,Elective,ICU,ESI,1737,1253,2857,3677,47738,Transferred
+PID0074,Patient_0074,77,Male,AB-,Neurology,Dr. Mehta,Stroke,2023-06-28,2023-07-12,14,Referral,Semi-Private,ESI,2146,10485,7333,25070,72932,Deceased
+PID0075,Patient_0075,63,Male,AB-,Pediatrics,Dr. Sharma,Migraine,2023-10-16,2023-10-25,9,Elective,Day Care,Private,3856,11601,4677,10353,61335,Deceased
+PID0076,Patient_0076,43,Female,O+,Oncology,Dr. Reddy,Migraine,2022-09-14,2022-09-29,15,Referral,Private,CGHS,2373,4386,3324,37481,80786,Deceased
+PID0077,Patient_0077,77,Female,B-,Cardiology,Dr. Das,Migraine,2022-10-09,2022-10-10,1,Referral,Semi-Private,Ayushman Bharat,3844,13209,6744,15081,38878,AMA
+PID0078,Patient_0078,22,Female,B+,Orthopedics,Dr. Sharma,Pneumonia,2023-11-26,2023-12-21,25,Emergency,Private,Private,7960,7722,473,37982,245177,Deceased
+PID0079,Patient_0079,21,Female,AB-,ICU,Dr. Gupta,Asthma,2022-06-29,2022-07-06,7,Elective,Private,CGHS,5610,4965,7003,10783,62021,Deceased
+PID0080,Patient_0080,33,Female,A-,General Surgery,Dr. Iyer,Appendicitis,2022-03-19,2022-03-24,5,Elective,Private,Private,2239,13454,3432,912,28993,Follow-up Required
+PID0081,Patient_0081,52,Female,B-,Orthopedics,Dr. Verma,Migraine,2023-01-26,2023-02-22,27,Referral,General,Self-pay,1705,10650,7443,36792,100920,AMA
+PID0082,Patient_0082,19,Male,B+,Neurology,Dr. Sharma,Hypertension,2023-10-27,2023-11-10,14,Elective,ICU,Private,3993,8571,1151,6369,71993,Follow-up Required
+PID0083,Patient_0083,24,Male,O-,General Surgery,Dr. Patel,Migraine,2023-03-06,2023-03-25,19,Emergency,ICU,Self-pay,6543,7186,7892,18333,157728,Transferred
+PID0084,Patient_0084,52,Female,A-,ICU,Dr. Gupta,Hypertension,2023-01-07,2023-01-11,4,Referral,Semi-Private,Ayushman Bharat,4761,5020,1754,8005,33823,Recovered
+PID0085,Patient_0085,47,Male,B-,Oncology,Dr. Mehta,Arthritis,2022-02-21,2022-03-19,26,Emergency,Private,ESI,3181,1624,6997,36320,127647,Follow-up Required
+PID0086,Patient_0086,23,Male,A+,Neurology,Dr. Iyer,Pneumonia,2022-01-03,2022-01-12,9,Elective,Semi-Private,Ayushman Bharat,2929,2301,5615,1689,35966,AMA
+PID0087,Patient_0087,38,Female,AB-,Cardiology,Dr. Mehta,Diabetes,2022-01-17,2022-01-23,6,Elective,Day Care,Ayushman Bharat,5809,2362,6308,4165,47689,Recovered
+PID0088,Patient_0088,33,Male,AB-,Dermatology,Dr. Sharma,Asthma,2023-04-08,2023-04-25,17,Elective,ICU,CGHS,3970,8004,5470,2041,83005,Deceased
+PID0089,Patient_0089,15,Female,AB+,Emergency,Dr. Das,Stroke,2023-03-31,2023-04-03,3,Referral,Day Care,Private,2038,2567,2452,40915,52048,Deceased
+PID0090,Patient_0090,60,Female,B-,Orthopedics,Dr. Patel,Asthma,2023-06-02,2023-06-22,20,Elective,Private,Self-pay,7405,14680,1961,28185,192926,Deceased
+PID0091,Patient_0091,17,Female,A-,Emergency,Dr. Reddy,Appendicitis,2023-03-02,2023-03-26,24,Emergency,General,CGHS,6948,4676,3266,10003,184697,Deceased
+PID0092,Patient_0092,52,Male,AB+,Neurology,Dr. Iyer,Hypertension,2022-04-09,2022-05-03,24,Elective,ICU,CGHS,6304,9701,4801,21603,187401,AMA
+PID0093,Patient_0093,50,Male,A-,Orthopedics,Dr. Das,Asthma,2023-09-07,2023-09-17,10,Elective,Day Care,Private,3242,3035,5579,31600,72634,Recovered
+PID0094,Patient_0094,33,Male,O+,General Surgery,Dr. Iyer,Arthritis,2022-10-13,2022-11-01,19,Emergency,Semi-Private,Private,6526,11558,5464,36486,177502,AMA
+PID0095,Patient_0095,5,Male,A-,Neurology,Dr. Mehta,Arthritis,2022-12-14,2022-12-26,12,Referral,Day Care,ESI,6884,7066,770,9297,99741,Deceased
+PID0096,Patient_0096,48,Male,A+,Neurology,Dr. Gupta,Pneumonia,2023-03-06,2023-03-21,15,Emergency,Semi-Private,Ayushman Bharat,7411,5814,6563,37197,160739,Recovered
+PID0097,Patient_0097,39,Male,A-,Radiology,Dr. Reddy,Migraine,2023-11-22,2023-11-25,3,Elective,ICU,CGHS,6473,7742,3592,17902,48655,AMA
+PID0098,Patient_0098,80,Male,A+,Radiology,Dr. Iyer,Pneumonia,2023-11-26,2023-12-18,22,Emergency,Private,ESI,1872,4112,3437,39277,88010,Transferred
+PID0099,Patient_0099,46,Female,B-,Orthopedics,Dr. Sharma,Migraine,2022-09-19,2022-09-29,10,Referral,Day Care,Private,7619,7555,1639,8466,93850,Recovered
+PID0100,Patient_0100,10,Female,AB+,General Surgery,Dr. Sharma,Migraine,2023-02-11,2023-03-11,28,Referral,ICU,Private,2137,14624,2764,37732,114956,Recovered
+PID0101,Patient_0101,46,Male,B-,Neurology,Dr. Das,Migraine,2023-02-19,2023-02-20,1,Elective,Day Care,Self-pay,7149,6428,921,28620,43118,Follow-up Required
+PID0102,Patient_0102,44,Male,B-,Emergency,Dr. Verma,Appendicitis,2022-03-22,2022-04-04,13,Elective,Private,ESI,7882,3254,825,33455,140000,Transferred
+PID0103,Patient_0103,37,Male,B+,Oncology,Dr. Mehta,Arthritis,2022-04-16,2022-04-21,5,Referral,ICU,Self-pay,2752,12955,6418,42959,76092,Follow-up Required
+PID0104,Patient_0104,77,Female,O+,Dermatology,Dr. Gupta,Appendicitis,2023-08-17,2023-09-01,15,Elective,Day Care,CGHS,2736,7705,759,30731,80235,AMA
+PID0105,Patient_0105,44,Male,A-,Radiology,Dr. Nair,Hypertension,2023-06-04,2023-06-07,3,Referral,Day Care,Ayushman Bharat,1966,6541,7013,18813,38265,Deceased
+PID0106,Patient_0106,75,Female,B+,Cardiology,Dr. Nair,Arthritis,2023-04-19,2023-05-08,19,Emergency,ICU,CGHS,6839,3584,2833,39649,176007,AMA
+PID0107,Patient_0107,27,Male,O-,Cardiology,Dr. Verma,Migraine,2022-03-28,2022-04-14,17,Elective,Private,Self-pay,5099,9086,4482,39964,140215,Deceased
+PID0108,Patient_0108,81,Female,O+,Cardiology,Dr. Gupta,Fracture,2022-12-13,2023-01-04,22,Elective,Day Care,ESI,4200,2048,4770,44458,143676,AMA
+PID0109,Patient_0109,23,Female,AB+,Emergency,Dr. Singh,Diabetes,2022-03-25,2022-04-13,19,Referral,Private,ESI,2556,10249,6006,5552,70371,Follow-up Required
+PID0110,Patient_0110,59,Female,AB-,ICU,Dr. Gupta,Hypertension,2022-04-06,2022-04-27,21,Emergency,Semi-Private,ESI,4470,5560,1676,14037,115143,Transferred
+PID0111,Patient_0111,17,Male,AB+,ICU,Dr. Iyer,Asthma,2022-03-21,2022-03-31,10,Emergency,Semi-Private,ESI,1809,11345,2958,40503,72896,Follow-up Required
+PID0112,Patient_0112,61,Female,AB-,Cardiology,Dr. Reddy,Appendicitis,2022-06-19,2022-07-13,24,Emergency,Day Care,ESI,7040,12289,2145,29111,212505,AMA
+PID0113,Patient_0113,29,Female,B+,Emergency,Dr. Das,Migraine,2023-04-26,2023-05-25,29,Emergency,Day Care,ESI,5282,13106,2508,25026,193818,AMA
+PID0114,Patient_0114,66,Female,A-,Emergency,Dr. Iyer,Fracture,2022-02-23,2022-03-16,21,Emergency,Private,Self-pay,7327,14359,4426,8170,180822,Follow-up Required
+PID0115,Patient_0115,60,Female,O-,Orthopedics,Dr. Verma,Migraine,2022-05-31,2022-06-27,27,Emergency,ICU,CGHS,4363,936,3598,3490,125825,AMA
+PID0116,Patient_0116,45,Male,AB-,Orthopedics,Dr. Gupta,Stroke,2022-08-18,2022-08-19,1,Elective,Day Care,CGHS,2627,1127,2550,30962,37266,Recovered
+PID0117,Patient_0117,32,Male,O+,Neurology,Dr. Iyer,Arthritis,2022-01-20,2022-01-29,9,Emergency,General,ESI,5823,7434,1110,18881,79832,Deceased
+PID0118,Patient_0118,84,Male,B+,Radiology,Dr. Patel,Fracture,2023-10-17,2023-11-12,26,Elective,ICU,CGHS,5594,10276,4591,1077,161388,Follow-up Required
+PID0119,Patient_0119,78,Male,AB+,General Surgery,Dr. Mehta,Fracture,2022-12-28,2023-01-05,8,Elective,General,Self-pay,5788,6408,754,34475,87941,AMA
+PID0120,Patient_0120,7,Male,O-,Emergency,Dr. Patel,Appendicitis,2022-09-17,2022-10-11,24,Emergency,General,Private,3475,12508,5582,41173,142663,Follow-up Required
+PID0121,Patient_0121,27,Male,O+,Radiology,Dr. Nair,Stroke,2022-12-13,2023-01-09,27,Emergency,General,ESI,2604,1533,6065,29994,107900,Recovered
+PID0122,Patient_0122,44,Male,O+,ICU,Dr. Reddy,Asthma,2022-11-20,2022-12-20,30,Elective,General,Private,5378,4650,499,49367,215856,AMA
+PID0123,Patient_0123,52,Female,O-,General Surgery,Dr. Reddy,Migraine,2022-05-08,2022-06-03,26,Referral,Private,CGHS,4667,6054,1730,32519,161645,Deceased
+PID0124,Patient_0124,82,Female,O+,Neurology,Dr. Iyer,Pneumonia,2022-03-22,2022-04-05,14,Elective,Day Care,Self-pay,4131,2180,855,21490,82359,Transferred
+PID0125,Patient_0125,62,Male,AB+,Cardiology,Dr. Gupta,Arthritis,2023-03-31,2023-04-12,12,Elective,Day Care,ESI,5063,4998,5438,3759,74951,Recovered
+PID0126,Patient_0126,82,Female,O-,Radiology,Dr. Sharma,Stroke,2022-05-27,2022-06-24,28,Elective,Day Care,CGHS,2050,4366,6577,42281,110624,Follow-up Required
+PID0127,Patient_0127,62,Female,AB+,Emergency,Dr. Gupta,Migraine,2022-06-07,2022-06-29,22,Elective,Private,ESI,7751,1759,4901,9023,186205,Recovered
+PID0128,Patient_0128,28,Female,B-,Radiology,Dr. Iyer,Diabetes,2022-01-27,2022-02-20,24,Referral,Private,Self-pay,6101,2429,2344,17058,168255,Transferred
+PID0129,Patient_0129,14,Female,A-,Radiology,Dr. Mehta,Migraine,2022-05-06,2022-05-11,5,Referral,Day Care,Private,2219,13779,5786,20944,51604,AMA
+PID0130,Patient_0130,27,Male,AB-,Emergency,Dr. Iyer,Cancer,2022-06-11,2022-07-04,23,Emergency,Private,Ayushman Bharat,2494,3792,6688,9101,76943,Follow-up Required
+PID0131,Patient_0131,75,Female,AB+,Neurology,Dr. Das,Fracture,2023-01-13,2023-01-28,15,Elective,Day Care,CGHS,2038,5567,3461,46984,86582,Transferred
+PID0132,Patient_0132,14,Male,B+,Radiology,Dr. Nair,Asthma,2022-11-21,2022-12-12,21,Elective,Day Care,CGHS,4322,2602,7392,36130,136886,Recovered
+PID0133,Patient_0133,43,Female,A-,Neurology,Dr. Mehta,Appendicitis,2023-06-15,2023-06-20,5,Elective,Semi-Private,Ayushman Bharat,7310,4194,3034,34006,77784,AMA
+PID0134,Patient_0134,43,Male,B+,Dermatology,Dr. Iyer,Fracture,2022-05-09,2022-05-30,21,Referral,Day Care,Ayushman Bharat,5617,11001,1581,38784,169323,AMA
+PID0135,Patient_0135,8,Female,A+,Orthopedics,Dr. Sharma,Arthritis,2023-08-01,2023-08-03,2,Elective,Day Care,Private,3668,11168,1926,37495,57925,AMA
+PID0136,Patient_0136,56,Female,AB-,Pediatrics,Dr. Nair,Fracture,2023-05-10,2023-05-18,8,Elective,Semi-Private,Private,7141,1481,1494,28809,88912,Follow-up Required
+PID0137,Patient_0137,45,Male,O-,Emergency,Dr. Reddy,Stroke,2022-05-28,2022-06-08,11,Emergency,ICU,CGHS,7731,6570,4418,36808,132837,AMA
+PID0138,Patient_0138,23,Male,B+,Orthopedics,Dr. Sharma,Pneumonia,2023-04-06,2023-04-14,8,Elective,Day Care,Private,4646,14658,5241,27402,84469,Transferred
+PID0139,Patient_0139,70,Female,B-,Radiology,Dr. Nair,Pneumonia,2022-06-13,2022-06-29,16,Emergency,Day Care,Private,5574,879,937,25771,116771,Recovered
+PID0140,Patient_0140,68,Female,B+,Dermatology,Dr. Nair,Pneumonia,2022-02-21,2022-03-03,10,Elective,Private,Self-pay,5896,633,7140,7044,73777,AMA
+PID0141,Patient_0141,11,Female,AB-,Dermatology,Dr. Iyer,Cancer,2022-02-16,2022-03-01,13,Referral,Private,Ayushman Bharat,4469,9564,2564,4818,75043,Follow-up Required
+PID0142,Patient_0142,17,Male,AB+,General Surgery,Dr. Gupta,Appendicitis,2022-05-02,2022-05-07,5,Referral,General,CGHS,6069,6490,6384,9454,52673,Recovered
+PID0143,Patient_0143,47,Male,O-,Radiology,Dr. Iyer,Migraine,2022-05-21,2022-06-13,23,Referral,Private,ESI,2720,10432,7516,33784,114292,Deceased
+PID0144,Patient_0144,43,Female,AB-,Dermatology,Dr. Gupta,Asthma,2023-09-24,2023-10-18,24,Emergency,Private,Private,5675,9221,4212,46447,196080,Recovered
+PID0145,Patient_0145,44,Male,A+,Cardiology,Dr. Das,Migraine,2023-03-03,2023-03-22,19,Referral,ICU,ESI,3675,11241,6613,37910,125589,Follow-up Required
+PID0146,Patient_0146,84,Male,B-,General Surgery,Dr. Mehta,Cancer,2023-10-07,2023-10-31,24,Emergency,ICU,Private,1758,9880,7967,45909,105948,Deceased
+PID0147,Patient_0147,31,Male,B+,General Surgery,Dr. Iyer,Arthritis,2022-06-05,2022-06-19,14,Referral,Semi-Private,Ayushman Bharat,5363,14800,7149,48223,145254,AMA
+PID0148,Patient_0148,72,Female,O+,General Surgery,Dr. Gupta,Stroke,2023-11-10,2023-11-26,16,Referral,ICU,ESI,5265,9234,3004,35800,132278,Transferred
+PID0149,Patient_0149,43,Female,O-,Oncology,Dr. Singh,Pneumonia,2022-10-13,2022-10-31,18,Elective,Private,Ayushman Bharat,7274,3896,5854,46202,186884,AMA
+PID0150,Patient_0150,78,Female,A+,ICU,Dr. Reddy,Diabetes,2022-10-22,2022-10-26,4,Elective,General,Private,4327,13165,6791,9599,46863,Deceased
+PID0151,Patient_0151,66,Male,A-,Oncology,Dr. Verma,Asthma,2023-11-03,2023-11-12,9,Referral,Day Care,ESI,3721,9708,5903,17800,66900,Transferred
+PID0152,Patient_0152,72,Female,A-,Oncology,Dr. Verma,Hypertension,2022-02-21,2022-03-15,22,Referral,Semi-Private,CGHS,2320,7271,2905,47012,108228,Follow-up Required
+PID0153,Patient_0153,65,Male,B-,Radiology,Dr. Verma,Pneumonia,2022-06-11,2022-06-25,14,Referral,General,ESI,4131,5176,5491,3877,72378,Deceased
+PID0154,Patient_0154,9,Male,A+,General Surgery,Dr. Nair,Stroke,2022-06-30,2022-07-30,30,Elective,Day Care,Ayushman Bharat,7635,14791,7786,18970,270597,Recovered
+PID0155,Patient_0155,63,Female,B-,ICU,Dr. Iyer,Migraine,2022-12-10,2022-12-20,10,Emergency,Private,ESI,2599,14443,4330,30672,75435,Deceased
+PID0156,Patient_0156,28,Male,AB+,Cardiology,Dr. Gupta,Pneumonia,2023-10-26,2023-11-04,9,Elective,Day Care,Private,6151,11549,6403,12659,85970,Recovered
+PID0157,Patient_0157,17,Female,B-,Neurology,Dr. Mehta,Migraine,2023-02-15,2023-03-09,22,Elective,Private,Private,4150,4564,255,17090,113209,AMA
+PID0158,Patient_0158,78,Male,AB-,Cardiology,Dr. Singh,Appendicitis,2023-08-20,2023-09-13,24,Elective,Semi-Private,Self-pay,7175,4371,708,43764,221043,Follow-up Required
+PID0159,Patient_0159,20,Male,AB-,Pediatrics,Dr. Gupta,Arthritis,2022-11-15,2022-12-08,23,Referral,Day Care,Private,3309,4090,1294,31338,112829,Deceased
+PID0160,Patient_0160,65,Female,O-,ICU,Dr. Verma,Cancer,2023-07-17,2023-08-16,30,Emergency,Day Care,CGHS,7073,12865,5080,5365,235500,Recovered
+PID0161,Patient_0161,69,Female,A-,Oncology,Dr. Das,Asthma,2023-07-15,2023-08-13,29,Referral,Semi-Private,Ayushman Bharat,2727,3195,2887,34101,119266,Deceased
+PID0162,Patient_0162,70,Male,AB-,Radiology,Dr. Sharma,Migraine,2022-04-04,2022-05-03,29,Referral,Private,CGHS,2580,8909,3603,29936,117268,Deceased
+PID0163,Patient_0163,5,Male,A+,Oncology,Dr. Das,Fracture,2022-09-18,2022-10-15,27,Emergency,ICU,CGHS,1871,7441,3022,45900,106880,AMA
+PID0164,Patient_0164,22,Female,A-,General Surgery,Dr. Gupta,Diabetes,2023-02-23,2023-03-01,6,Referral,Day Care,ESI,5174,14747,7713,24739,78243,AMA
+PID0165,Patient_0165,73,Male,O+,General Surgery,Dr. Iyer,Stroke,2022-05-02,2022-05-08,6,Elective,Day Care,Self-pay,7462,4148,7038,227,56185,Follow-up Required
+PID0166,Patient_0166,34,Male,A+,Oncology,Dr. Nair,Appendicitis,2023-01-24,2023-02-20,27,Referral,ICU,Ayushman Bharat,2770,5016,1744,47515,129065,Recovered
+PID0167,Patient_0167,13,Male,B-,Orthopedics,Dr. Das,Hypertension,2022-09-04,2022-09-11,7,Referral,General,Self-pay,5157,10294,5705,46090,98188,Deceased
+PID0168,Patient_0168,32,Female,O-,Cardiology,Dr. Mehta,Asthma,2022-08-28,2022-09-15,18,Emergency,Private,ESI,3869,4336,6882,47940,128800,Follow-up Required
+PID0169,Patient_0169,43,Female,AB-,Pediatrics,Dr. Sharma,Asthma,2022-08-15,2022-08-29,14,Emergency,Private,Self-pay,6346,14913,6222,11477,121456,Follow-up Required
+PID0170,Patient_0170,58,Female,B-,General Surgery,Dr. Mehta,Pneumonia,2022-11-23,2022-12-16,23,Emergency,Private,ESI,4583,3512,6380,35253,150554,Deceased
+PID0171,Patient_0171,57,Male,O-,General Surgery,Dr. Iyer,Asthma,2022-03-01,2022-03-19,18,Referral,General,Self-pay,2598,6863,2189,16711,72527,AMA
+PID0172,Patient_0172,29,Male,B-,Cardiology,Dr. Singh,Diabetes,2022-04-05,2022-04-23,18,Referral,Day Care,ESI,7018,10411,5139,2591,144465,Deceased
+PID0173,Patient_0173,47,Female,B-,Pediatrics,Dr. Sharma,Cancer,2022-08-02,2022-08-30,28,Referral,Day Care,ESI,3056,12648,1161,48947,148324,Deceased
+PID0174,Patient_0174,46,Female,O-,Pediatrics,Dr. Reddy,Migraine,2022-09-03,2022-09-21,18,Referral,ICU,Self-pay,5871,11128,3143,20212,140161,Recovered
+PID0175,Patient_0175,45,Male,A+,Oncology,Dr. Gupta,Appendicitis,2023-04-26,2023-05-21,25,Elective,Day Care,Ayushman Bharat,4890,1249,4808,14501,142808,Follow-up Required
+PID0176,Patient_0176,24,Female,O-,Oncology,Dr. Gupta,Cancer,2023-03-04,2023-03-14,10,Elective,ICU,Self-pay,4611,9835,7026,16104,79075,Deceased
+PID0177,Patient_0177,50,Male,A+,Neurology,Dr. Mehta,Asthma,2022-06-22,2022-07-16,24,Emergency,General,CGHS,5500,3515,7711,35529,178755,Deceased
+PID0178,Patient_0178,85,Female,A+,Oncology,Dr. Patel,Stroke,2022-05-21,2022-06-17,27,Referral,Day Care,Self-pay,1574,4083,4342,29885,80808,Deceased
+PID0179,Patient_0179,73,Female,A+,ICU,Dr. Reddy,Hypertension,2022-01-17,2022-01-18,1,Referral,ICU,ESI,1637,9173,6116,18005,34931,Recovered
+PID0180,Patient_0180,24,Female,AB+,Oncology,Dr. Verma,Arthritis,2022-04-09,2022-04-26,17,Emergency,Private,Self-pay,5812,4635,6878,23228,133545,Deceased
+PID0181,Patient_0181,33,Female,A+,Pediatrics,Dr. Patel,Hypertension,2023-08-02,2023-08-10,8,Referral,General,ESI,2265,7140,3306,24718,53284,Recovered
+PID0182,Patient_0182,60,Female,O+,Emergency,Dr. Das,Fracture,2023-05-27,2023-06-24,28,Emergency,General,Private,5826,1197,2082,13855,180262,Follow-up Required
+PID0183,Patient_0183,9,Female,A-,Neurology,Dr. Gupta,Hypertension,2023-08-01,2023-08-23,22,Elective,Semi-Private,Ayushman Bharat,3197,10117,1381,49299,131131,Transferred
+PID0184,Patient_0184,54,Male,O-,ICU,Dr. Gupta,Diabetes,2023-08-04,2023-08-31,27,Emergency,General,Self-pay,7689,12619,1346,45174,266742,Transferred
+PID0185,Patient_0185,82,Female,AB-,Dermatology,Dr. Das,Diabetes,2022-03-19,2022-03-30,11,Elective,Semi-Private,Private,7836,5847,442,41557,134042,Follow-up Required
+PID0186,Patient_0186,28,Male,A-,Dermatology,Dr. Reddy,Fracture,2023-01-20,2023-02-03,14,Elective,Semi-Private,Self-pay,7825,10635,2619,16151,138955,Transferred
+PID0187,Patient_0187,51,Female,A-,Orthopedics,Dr. Patel,Hypertension,2023-02-03,2023-02-14,11,Emergency,General,ESI,4025,7786,3148,49895,105104,Deceased
+PID0188,Patient_0188,76,Male,O-,ICU,Dr. Reddy,Fracture,2023-04-05,2023-04-23,18,Elective,General,Private,1715,1968,3099,36321,72258,Deceased
+PID0189,Patient_0189,15,Male,B+,ICU,Dr. Verma,Arthritis,2023-02-02,2023-02-27,25,Elective,Private,Private,5768,3278,5814,24951,178243,Deceased
+PID0190,Patient_0190,26,Female,O+,General Surgery,Dr. Singh,Diabetes,2022-05-30,2022-06-02,3,Emergency,ICU,Ayushman Bharat,3955,8433,6611,5041,31950,Follow-up Required
+PID0191,Patient_0191,18,Female,O-,Neurology,Dr. Singh,Hypertension,2022-07-20,2022-08-04,15,Elective,Private,Self-pay,4741,5943,7094,40644,124796,Follow-up Required
+PID0192,Patient_0192,46,Female,AB-,Dermatology,Dr. Verma,Migraine,2022-05-20,2022-05-30,10,Referral,Semi-Private,Private,4073,3410,3462,20915,68517,Deceased
+PID0193,Patient_0193,55,Male,AB-,Emergency,Dr. Patel,Arthritis,2022-10-15,2022-11-11,27,Referral,Semi-Private,Self-pay,3136,10203,4669,11791,111335,AMA
+PID0194,Patient_0194,57,Female,AB+,Radiology,Dr. Mehta,Pneumonia,2022-03-12,2022-04-08,27,Emergency,ICU,Ayushman Bharat,3482,4639,5595,10101,114349,Deceased
+PID0195,Patient_0195,73,Male,A-,ICU,Dr. Reddy,Asthma,2023-08-20,2023-09-02,13,Emergency,Private,ESI,1801,13455,3145,45982,85995,Follow-up Required
+PID0196,Patient_0196,56,Male,AB-,Emergency,Dr. Reddy,Fracture,2022-02-15,2022-03-06,19,Elective,ICU,Self-pay,1586,2115,2319,14549,49117,Follow-up Required
+PID0197,Patient_0197,49,Male,B+,Cardiology,Dr. Nair,Fracture,2023-05-28,2023-06-02,5,Elective,Private,Private,3920,7315,7741,5626,40282,Deceased
+PID0198,Patient_0198,66,Female,A-,Emergency,Dr. Nair,Fracture,2022-07-31,2022-08-17,17,Elective,General,CGHS,5089,12329,5907,29651,134400,Recovered
+PID0199,Patient_0199,18,Female,AB-,Neurology,Dr. Verma,Asthma,2022-12-18,2023-01-08,21,Emergency,ICU,ESI,2929,9542,1511,21691,94253,Transferred
+PID0200,Patient_0200,60,Female,A+,General Surgery,Dr. Sharma,Arthritis,2023-10-18,2023-11-09,22,Referral,Semi-Private,ESI,3116,7865,5051,28151,109619,AMA
+PID0201,Patient_0201,18,Female,AB-,ICU,Dr. Mehta,Appendicitis,2022-03-06,2022-03-25,19,Referral,Private,Ayushman Bharat,4170,3728,3948,7468,94374,Deceased
+PID0202,Patient_0202,80,Female,A-,Orthopedics,Dr. Gupta,Appendicitis,2023-09-18,2023-10-01,13,Referral,Semi-Private,Private,5250,10614,1613,44144,124621,Recovered
+PID0203,Patient_0203,19,Male,AB+,Neurology,Dr. Gupta,Stroke,2022-09-02,2022-09-12,10,Elective,Semi-Private,Self-pay,5684,6864,3626,39087,106417,Follow-up Required
+PID0204,Patient_0204,27,Female,A+,ICU,Dr. Mehta,Migraine,2023-10-23,2023-11-22,30,Elective,General,Self-pay,3866,2798,1732,20616,141126,Transferred
+PID0205,Patient_0205,54,Female,AB-,ICU,Dr. Iyer,Migraine,2022-07-19,2022-08-15,27,Emergency,General,Ayushman Bharat,4851,11718,4228,27238,174161,Recovered
+PID0206,Patient_0206,9,Female,A-,Pediatrics,Dr. Verma,Asthma,2022-08-14,2022-08-24,10,Referral,General,Private,3864,3255,6595,29971,78461,Follow-up Required
+PID0207,Patient_0207,10,Male,O+,Radiology,Dr. Iyer,Cancer,2023-01-11,2023-01-29,18,Emergency,ICU,Private,4982,2177,6229,42839,140921,AMA
+PID0208,Patient_0208,20,Female,B+,Oncology,Dr. Verma,Arthritis,2022-03-31,2022-04-15,15,Referral,Semi-Private,ESI,7145,6244,7253,46579,167251,Transferred
+PID0209,Patient_0209,49,Female,O+,ICU,Dr. Singh,Arthritis,2022-03-02,2022-03-21,19,Referral,Private,Ayushman Bharat,5913,3258,2851,46140,164596,Recovered
+PID0210,Patient_0210,57,Male,O-,Cardiology,Dr. Singh,Stroke,2022-05-19,2022-06-13,25,Emergency,ICU,Self-pay,7246,14689,1287,16362,213488,Transferred
+PID0211,Patient_0211,39,Female,O+,General Surgery,Dr. Reddy,Migraine,2023-08-15,2023-09-05,21,Referral,Private,Self-pay,2118,10881,6709,6101,68169,Deceased
+PID0212,Patient_0212,5,Male,AB+,Orthopedics,Dr. Nair,Appendicitis,2022-12-02,2022-12-21,19,Emergency,ICU,Private,2018,13536,4578,26064,82520,AMA
+PID0213,Patient_0213,75,Male,A+,Dermatology,Dr. Mehta,Arthritis,2022-10-18,2022-10-29,11,Emergency,ICU,CGHS,5475,13415,3015,44731,121386,Recovered
+PID0214,Patient_0214,63,Female,B+,Cardiology,Dr. Reddy,Cancer,2022-06-11,2022-06-26,15,Elective,General,Private,7140,2661,7426,42598,159785,AMA
+PID0215,Patient_0215,26,Female,A-,Cardiology,Dr. Reddy,Pneumonia,2022-03-26,2022-04-07,12,Referral,General,CGHS,7447,11959,6386,15344,123053,Transferred
+PID0216,Patient_0216,21,Female,A-,Dermatology,Dr. Verma,Asthma,2023-05-04,2023-05-07,3,Elective,Semi-Private,Self-pay,7070,7791,276,528,29805,Recovered
+PID0217,Patient_0217,16,Female,B+,Orthopedics,Dr. Patel,Appendicitis,2022-08-23,2022-09-05,13,Referral,Semi-Private,CGHS,4511,14934,2651,8986,85214,Follow-up Required
+PID0218,Patient_0218,83,Male,AB+,Neurology,Dr. Nair,Appendicitis,2023-07-31,2023-08-01,1,Referral,ICU,ESI,7418,3990,5345,49038,65791,Recovered
+PID0219,Patient_0219,20,Male,O+,Dermatology,Dr. Reddy,Appendicitis,2022-04-13,2022-04-18,5,Referral,General,ESI,5017,5652,6680,9163,46580,Follow-up Required
+PID0220,Patient_0220,82,Male,AB+,Pediatrics,Dr. Sharma,Pneumonia,2023-09-08,2023-09-28,20,Elective,General,ESI,3183,8982,5171,33392,111205,Deceased
+PID0221,Patient_0221,35,Male,AB+,Radiology,Dr. Das,Fracture,2023-01-31,2023-02-04,4,Referral,ICU,Private,5827,697,3158,20740,47903,Follow-up Required
+PID0222,Patient_0222,65,Male,A+,Orthopedics,Dr. Sharma,Arthritis,2023-12-01,2023-12-07,6,Elective,Day Care,Private,2053,725,2347,14138,29528,Follow-up Required
+PID0223,Patient_0223,56,Female,A-,Orthopedics,Dr. Iyer,Asthma,2023-03-02,2023-03-16,14,Referral,Semi-Private,ESI,6546,3001,2473,5478,102596,Follow-up Required
+PID0224,Patient_0224,80,Male,A-,Orthopedics,Dr. Singh,Diabetes,2022-12-01,2022-12-14,13,Elective,General,Self-pay,7479,14368,2154,3794,117543,Follow-up Required
+PID0225,Patient_0225,44,Male,AB-,Neurology,Dr. Patel,Hypertension,2023-09-16,2023-09-18,2,Elective,Day Care,Ayushman Bharat,7299,2748,5946,743,24035,AMA
+PID0226,Patient_0226,21,Male,O+,Pediatrics,Dr. Patel,Hypertension,2022-06-20,2022-07-02,12,Referral,Day Care,CGHS,4244,13723,3717,17824,86192,Deceased
+PID0227,Patient_0227,51,Male,A-,Cardiology,Dr. Nair,Arthritis,2023-04-12,2023-04-29,17,Emergency,Day Care,CGHS,2867,6524,1488,16719,73470,Recovered
+PID0228,Patient_0228,10,Female,B-,Radiology,Dr. Gupta,Diabetes,2022-01-13,2022-01-21,8,Elective,Semi-Private,Self-pay,2729,3432,7828,2317,35409,AMA
+PID0229,Patient_0229,14,Male,B-,Dermatology,Dr. Gupta,Fracture,2022-10-05,2022-11-01,27,Referral,General,Self-pay,5612,11531,7588,3451,174094,Recovered
+PID0230,Patient_0230,41,Male,O+,Pediatrics,Dr. Gupta,Fracture,2023-04-22,2023-05-20,28,Referral,Private,Ayushman Bharat,6030,7983,265,24177,201265,Transferred
+PID0231,Patient_0231,80,Male,AB+,Radiology,Dr. Verma,Asthma,2023-04-21,2023-05-03,12,Emergency,Semi-Private,Ayushman Bharat,7729,13541,2208,9867,118364,AMA
+PID0232,Patient_0232,6,Male,B-,Emergency,Dr. Sharma,Diabetes,2023-10-14,2023-11-10,27,Elective,ICU,CGHS,7546,12414,2719,6812,225687,Transferred
+PID0233,Patient_0233,10,Male,A-,Oncology,Dr. Iyer,Diabetes,2022-10-14,2022-10-17,3,Referral,Semi-Private,Self-pay,7241,6602,3955,49014,81294,Recovered
+PID0234,Patient_0234,12,Female,O-,General Surgery,Dr. Mehta,Cancer,2023-08-30,2023-09-18,19,Elective,ICU,Private,3889,4776,7170,20644,106481,Transferred
+PID0235,Patient_0235,22,Female,AB+,Dermatology,Dr. Patel,Stroke,2022-03-18,2022-03-25,7,Emergency,Day Care,Private,2365,3193,3882,30543,54173,Transferred
+PID0236,Patient_0236,64,Male,B-,Pediatrics,Dr. Patel,Fracture,2023-04-08,2023-04-18,10,Elective,Semi-Private,CGHS,2791,13731,5820,19937,67398,Transferred
+PID0237,Patient_0237,70,Female,B-,Cardiology,Dr. Singh,Pneumonia,2022-12-31,2023-01-13,13,Emergency,ICU,CGHS,2924,1009,7999,26502,73522,Transferred
+PID0238,Patient_0238,12,Male,O+,Oncology,Dr. Mehta,Cancer,2022-05-05,2022-05-06,1,Emergency,General,CGHS,4781,6598,5822,41307,58508,Transferred
+PID0239,Patient_0239,21,Female,AB+,Orthopedics,Dr. Gupta,Fracture,2023-10-24,2023-11-08,15,Elective,General,Self-pay,1849,8052,614,11009,47410,Deceased
+PID0240,Patient_0240,32,Male,O+,Neurology,Dr. Singh,Pneumonia,2022-06-26,2022-07-08,12,Elective,ICU,Ayushman Bharat,5153,14974,1417,2270,80497,Deceased
+PID0241,Patient_0241,40,Male,A+,General Surgery,Dr. Mehta,Diabetes,2022-03-04,2022-03-07,3,Elective,Private,Self-pay,3133,11029,7447,34459,62334,Follow-up Required
+PID0242,Patient_0242,77,Male,A+,ICU,Dr. Gupta,Diabetes,2023-05-12,2023-05-24,12,Elective,General,Self-pay,3715,3446,413,20897,69336,Follow-up Required
+PID0243,Patient_0243,79,Male,B-,Oncology,Dr. Mehta,Fracture,2023-01-02,2023-01-27,25,Referral,ICU,Private,3530,11262,2175,17467,119154,Transferred
+PID0244,Patient_0244,80,Male,B-,Emergency,Dr. Gupta,Arthritis,2022-06-30,2022-07-08,8,Elective,Day Care,Private,1731,12025,5938,23047,54858,Transferred
+PID0245,Patient_0245,16,Male,O-,Cardiology,Dr. Verma,Arthritis,2023-05-18,2023-05-20,2,Referral,Semi-Private,ESI,3292,826,4512,31325,43247,AMA
+PID0246,Patient_0246,46,Male,O-,Cardiology,Dr. Sharma,Stroke,2022-07-01,2022-07-31,30,Emergency,Private,Self-pay,6305,12045,7713,9283,218191,Follow-up Required
+PID0247,Patient_0247,43,Female,O-,Emergency,Dr. Mehta,Stroke,2022-04-14,2022-04-25,11,Emergency,Day Care,Ayushman Bharat,7499,7657,6686,41894,138726,AMA
+PID0248,Patient_0248,80,Male,A+,Neurology,Dr. Reddy,Pneumonia,2022-08-17,2022-09-08,22,Referral,Day Care,Self-pay,7512,11780,2612,8345,188001,Follow-up Required
+PID0249,Patient_0249,82,Male,O-,Emergency,Dr. Das,Cancer,2022-02-03,2022-02-09,6,Referral,General,ESI,6739,9765,1052,32517,83768,AMA
+PID0250,Patient_0250,16,Male,O-,Emergency,Dr. Nair,Hypertension,2022-11-24,2022-11-30,6,Elective,General,CGHS,3672,3935,2244,45427,73638,Recovered
+PID0251,Patient_0251,58,Male,AB-,Neurology,Dr. Reddy,Migraine,2023-01-31,2023-02-15,15,Referral,Semi-Private,ESI,4602,6254,4673,24598,104555,Deceased
+PID0252,Patient_0252,9,Male,AB+,Pediatrics,Dr. Sharma,Appendicitis,2022-03-17,2022-04-12,26,Emergency,General,Ayushman Bharat,3639,2215,807,22400,120036,Recovered
+PID0253,Patient_0253,83,Male,A+,Radiology,Dr. Sharma,Diabetes,2022-12-13,2023-01-02,20,Emergency,Private,ESI,6854,3203,5175,28455,173913,Transferred
+PID0254,Patient_0254,75,Female,AB-,ICU,Dr. Singh,Pneumonia,2023-02-24,2023-03-19,23,Emergency,General,Private,3936,4391,985,3252,99156,Recovered
+PID0255,Patient_0255,42,Female,A-,Dermatology,Dr. Nair,Cancer,2023-03-14,2023-03-17,3,Elective,General,Private,2294,921,1895,11195,20893,Deceased
+PID0256,Patient_0256,38,Female,B+,Orthopedics,Dr. Iyer,Diabetes,2023-04-28,2023-05-14,16,Elective,General,Private,3014,6578,7453,24998,87253,Deceased
+PID0257,Patient_0257,33,Male,A-,Pediatrics,Dr. Das,Hypertension,2023-04-22,2023-05-01,9,Referral,Private,Ayushman Bharat,2738,12824,5905,43743,87114,Deceased
+PID0258,Patient_0258,75,Male,AB-,Cardiology,Dr. Reddy,Asthma,2023-08-27,2023-09-04,8,Elective,General,Self-pay,4929,9273,5828,31118,85651,Recovered
+PID0259,Patient_0259,71,Male,B-,Dermatology,Dr. Das,Stroke,2023-05-30,2023-06-18,19,Emergency,Semi-Private,CGHS,2485,12905,3878,11329,75327,Deceased
+PID0260,Patient_0260,60,Male,A-,Oncology,Dr. Mehta,Arthritis,2022-03-22,2022-04-13,22,Elective,Day Care,Self-pay,3612,5738,7661,47651,140514,Follow-up Required
+PID0261,Patient_0261,40,Female,A-,ICU,Dr. Nair,Hypertension,2022-11-30,2022-12-28,28,Elective,Semi-Private,ESI,7943,11975,5304,38507,278190,Follow-up Required
+PID0262,Patient_0262,17,Female,AB+,Orthopedics,Dr. Das,Fracture,2023-08-26,2023-09-14,19,Elective,ICU,Self-pay,7936,5187,7306,35103,198380,Follow-up Required
+PID0263,Patient_0263,9,Female,A+,Neurology,Dr. Singh,Diabetes,2023-09-16,2023-10-02,16,Elective,Private,ESI,2678,10629,5186,44617,103280,Recovered
+PID0264,Patient_0264,39,Male,B-,Emergency,Dr. Sharma,Appendicitis,2023-05-02,2023-06-01,30,Emergency,Private,Self-pay,3982,5594,2496,32218,159768,AMA
+PID0265,Patient_0265,58,Female,O-,Dermatology,Dr. Patel,Cancer,2022-10-03,2022-10-27,24,Emergency,Day Care,ESI,5118,3963,7682,26684,161161,Recovered
+PID0266,Patient_0266,69,Male,A+,General Surgery,Dr. Mehta,Asthma,2022-11-15,2022-12-08,23,Emergency,General,Self-pay,6158,974,1623,12632,156863,Recovered
+PID0267,Patient_0267,30,Male,B-,Pediatrics,Dr. Gupta,Migraine,2023-01-05,2023-01-28,23,Elective,ICU,Ayushman Bharat,5637,7003,5405,8118,150177,Deceased
+PID0268,Patient_0268,65,Male,O+,Dermatology,Dr. Iyer,Appendicitis,2022-07-01,2022-07-29,28,Emergency,ICU,CGHS,4320,3179,7062,16951,148152,Transferred
+PID0269,Patient_0269,32,Male,A+,Oncology,Dr. Verma,Cancer,2023-08-09,2023-09-03,25,Elective,Semi-Private,ESI,3704,11175,3554,33638,140967,Follow-up Required
+PID0270,Patient_0270,37,Female,O+,Dermatology,Dr. Singh,Pneumonia,2022-01-09,2022-01-17,8,Emergency,ICU,Private,4971,6668,7176,22853,76465,Follow-up Required
+PID0271,Patient_0271,79,Female,O+,Orthopedics,Dr. Sharma,Asthma,2023-10-01,2023-10-14,13,Referral,General,Self-pay,6926,14316,7076,24525,135955,Recovered
+PID0272,Patient_0272,46,Male,AB+,Pediatrics,Dr. Singh,Pneumonia,2022-12-11,2022-12-20,9,Referral,Private,ESI,3043,2956,4437,15748,50528,Recovered
+PID0273,Patient_0273,42,Male,O-,Pediatrics,Dr. Reddy,Diabetes,2023-11-03,2023-11-19,16,Referral,Semi-Private,Ayushman Bharat,4680,12570,489,38209,126148,Deceased
+PID0274,Patient_0274,69,Male,O+,Pediatrics,Dr. Mehta,Asthma,2023-11-19,2023-12-01,12,Referral,Day Care,ESI,2983,5313,999,30853,72961,AMA
+PID0275,Patient_0275,33,Female,O+,Emergency,Dr. Verma,Pneumonia,2023-11-02,2023-11-05,3,Referral,Private,Self-pay,4944,13412,7465,21713,57422,Recovered
+PID0276,Patient_0276,79,Female,O+,Dermatology,Dr. Das,Fracture,2023-04-27,2023-04-29,2,Elective,General,ESI,5368,3687,4299,7852,26574,Transferred
+PID0277,Patient_0277,57,Male,AB-,Dermatology,Dr. Nair,Stroke,2022-07-25,2022-08-05,11,Elective,Semi-Private,Private,4091,14629,6062,11819,77511,Recovered
+PID0278,Patient_0278,40,Male,AB+,Oncology,Dr. Mehta,Arthritis,2022-01-05,2022-01-20,15,Referral,ICU,Self-pay,7762,3095,4210,5769,129504,Deceased
+PID0279,Patient_0279,5,Female,B-,Cardiology,Dr. Iyer,Cancer,2023-05-04,2023-05-17,13,Emergency,General,ESI,7485,6612,7982,922,112821,Transferred
+PID0280,Patient_0280,21,Male,O+,Orthopedics,Dr. Reddy,Asthma,2022-12-19,2022-12-29,10,Elective,ICU,Ayushman Bharat,6322,5515,1568,4278,74581,Follow-up Required
+PID0281,Patient_0281,60,Female,A+,Neurology,Dr. Gupta,Migraine,2023-06-21,2023-07-02,11,Emergency,Semi-Private,ESI,4442,12789,1743,10805,74199,Transferred
+PID0282,Patient_0282,69,Female,O+,Neurology,Dr. Patel,Appendicitis,2022-01-23,2022-02-11,19,Referral,Day Care,CGHS,7325,11158,6689,2448,159470,Follow-up Required
+PID0283,Patient_0283,18,Female,AB-,Cardiology,Dr. Sharma,Fracture,2022-02-19,2022-03-13,22,Referral,Semi-Private,ESI,4914,7779,3315,8099,127301,Recovered
+PID0284,Patient_0284,17,Male,A-,ICU,Dr. Singh,Arthritis,2022-11-05,2022-11-19,14,Elective,General,CGHS,6461,11980,1323,27448,131205,Deceased
+PID0285,Patient_0285,30,Male,A+,Pediatrics,Dr. Iyer,Cancer,2022-07-23,2022-08-12,20,Referral,ICU,ESI,4432,12025,3556,19356,123577,Deceased
+PID0286,Patient_0286,5,Male,A-,Cardiology,Dr. Patel,Fracture,2022-12-05,2022-12-13,8,Referral,General,Private,6203,11461,4247,9774,75106,Transferred
+PID0287,Patient_0287,38,Female,O-,Radiology,Dr. Sharma,Fracture,2023-04-13,2023-04-23,10,Elective,General,CGHS,2931,14821,523,19042,63696,Recovered
+PID0288,Patient_0288,22,Male,O-,Neurology,Dr. Gupta,Appendicitis,2022-01-10,2022-02-07,28,Elective,Semi-Private,CGHS,5085,10687,2397,48042,203506,Deceased
+PID0289,Patient_0289,39,Male,A+,General Surgery,Dr. Nair,Diabetes,2023-02-14,2023-03-01,15,Emergency,General,Self-pay,6815,13556,1566,7409,124756,Follow-up Required
+PID0290,Patient_0290,77,Male,B+,Radiology,Dr. Mehta,Arthritis,2023-05-10,2023-06-05,26,Elective,ICU,CGHS,4610,13265,3137,40065,176327,Deceased
+PID0291,Patient_0291,13,Male,O-,Pediatrics,Dr. Gupta,Hypertension,2023-03-28,2023-03-30,2,Referral,Day Care,Ayushman Bharat,7271,14726,5753,34394,69415,Recovered
+PID0292,Patient_0292,36,Male,A+,Radiology,Dr. Gupta,Diabetes,2023-03-20,2023-04-11,22,Referral,Semi-Private,Ayushman Bharat,2717,14246,6970,36591,117581,Deceased
+PID0293,Patient_0293,26,Male,AB+,Orthopedics,Dr. Nair,Appendicitis,2023-05-23,2023-06-20,28,Elective,Semi-Private,CGHS,3473,5921,2478,3299,108942,Deceased
+PID0294,Patient_0294,78,Male,A-,Radiology,Dr. Patel,Migraine,2023-03-31,2023-04-26,26,Elective,ICU,CGHS,5162,5678,1172,32595,173657,Follow-up Required
+PID0295,Patient_0295,16,Female,O-,Dermatology,Dr. Das,Pneumonia,2023-07-17,2023-07-18,1,Elective,General,ESI,5664,9713,1894,42899,60170,Deceased
+PID0296,Patient_0296,84,Male,A+,Dermatology,Dr. Nair,Appendicitis,2022-12-06,2022-12-24,18,Elective,Private,Private,7364,7914,1134,6385,147985,Follow-up Required
+PID0297,Patient_0297,18,Female,A-,Cardiology,Dr. Mehta,Migraine,2023-06-19,2023-07-01,12,Elective,Day Care,ESI,2650,13965,6072,48661,100498,Transferred
+PID0298,Patient_0298,55,Female,A+,Oncology,Dr. Nair,Cancer,2022-05-04,2022-06-03,30,Referral,Day Care,CGHS,7371,6036,1082,49620,277868,Deceased
+PID0299,Patient_0299,80,Female,AB-,ICU,Dr. Mehta,Migraine,2023-04-14,2023-05-06,22,Referral,Semi-Private,Ayushman Bharat,1535,9189,6231,3183,52373,Transferred
+PID0300,Patient_0300,54,Male,O+,Dermatology,Dr. Das,Appendicitis,2022-05-12,2022-05-16,4,Elective,Private,Private,5629,14940,3351,27437,68244,Deceased
+PID0301,Patient_0301,57,Male,B-,Dermatology,Dr. Iyer,Pneumonia,2022-05-17,2022-05-22,5,Emergency,Day Care,Private,7246,9475,7250,20572,73527,AMA
+PID0302,Patient_0302,27,Female,AB+,ICU,Dr. Iyer,Appendicitis,2023-11-20,2023-11-25,5,Referral,Day Care,Private,7319,2390,6432,23084,68501,Deceased
+PID0303,Patient_0303,18,Female,B+,Cardiology,Dr. Reddy,Stroke,2022-01-14,2022-01-31,17,Elective,Private,ESI,1934,11481,663,13100,58122,Recovered
+PID0304,Patient_0304,74,Male,AB+,Cardiology,Dr. Gupta,Migraine,2022-10-30,2022-11-06,7,Emergency,Day Care,Private,2339,10594,7310,44271,78548,Recovered
+PID0305,Patient_0305,58,Female,B-,Emergency,Dr. Iyer,Hypertension,2023-01-26,2023-02-08,13,Referral,Private,Ayushman Bharat,1606,12684,2258,13309,49129,Follow-up Required
+PID0306,Patient_0306,29,Male,AB+,Pediatrics,Dr. Nair,Stroke,2023-09-10,2023-09-17,7,Emergency,ICU,Private,7092,1720,1731,11389,64484,Follow-up Required
+PID0307,Patient_0307,25,Male,B+,Dermatology,Dr. Singh,Hypertension,2022-09-28,2022-10-03,5,Elective,Day Care,CGHS,4207,8140,6013,10145,45333,Follow-up Required
+PID0308,Patient_0308,67,Male,B+,Dermatology,Dr. Iyer,Appendicitis,2023-11-09,2023-11-19,10,Referral,General,Ayushman Bharat,2097,13345,5997,20831,61143,Transferred
+PID0309,Patient_0309,73,Female,O-,General Surgery,Dr. Patel,Appendicitis,2023-03-02,2023-03-20,18,Elective,Private,ESI,3312,14973,1947,43472,120008,Follow-up Required
+PID0310,Patient_0310,76,Male,A+,Cardiology,Dr. Patel,Appendicitis,2023-06-28,2023-07-14,16,Referral,Private,Self-pay,5150,4437,7609,42091,136537,Recovered
+PID0311,Patient_0311,74,Female,AB-,Pediatrics,Dr. Sharma,Asthma,2023-01-31,2023-02-09,9,Emergency,Private,ESI,7811,6643,4413,33340,114695,AMA
+PID0312,Patient_0312,17,Male,AB+,Neurology,Dr. Iyer,Asthma,2023-06-11,2023-06-14,3,Emergency,Semi-Private,Ayushman Bharat,1560,10771,736,13813,30000,Deceased
+PID0313,Patient_0313,14,Male,A+,Neurology,Dr. Sharma,Migraine,2023-10-25,2023-11-21,27,Emergency,Private,Ayushman Bharat,7372,5934,510,5735,211223,Recovered
+PID0314,Patient_0314,34,Female,A+,Pediatrics,Dr. Reddy,Diabetes,2023-08-12,2023-09-08,27,Elective,General,Ayushman Bharat,5195,10825,3513,28378,182981,Recovered
+PID0315,Patient_0315,84,Male,O+,Orthopedics,Dr. Das,Hypertension,2023-10-19,2023-11-12,24,Referral,Private,Ayushman Bharat,7241,14397,794,23442,212417,Recovered
+PID0316,Patient_0316,61,Male,AB+,General Surgery,Dr. Reddy,Hypertension,2022-10-16,2022-11-10,25,Referral,Private,ESI,5382,3061,4570,14409,156590,AMA
+PID0317,Patient_0317,52,Female,A-,Cardiology,Dr. Iyer,Asthma,2023-11-25,2023-12-24,29,Elective,Semi-Private,Private,2658,2519,542,329,80472,Transferred
+PID0318,Patient_0318,70,Male,A-,Neurology,Dr. Mehta,Stroke,2023-02-27,2023-03-28,29,Emergency,Day Care,CGHS,3308,10607,7038,16563,130140,Follow-up Required
+PID0319,Patient_0319,75,Female,O-,Orthopedics,Dr. Singh,Fracture,2023-04-18,2023-05-09,21,Elective,Semi-Private,ESI,3553,2108,1817,47552,126090,Recovered
+PID0320,Patient_0320,13,Female,B+,Oncology,Dr. Gupta,Migraine,2022-10-19,2022-11-08,20,Referral,Day Care,Private,5191,5879,5249,43215,158163,AMA
+PID0321,Patient_0321,5,Female,O-,Emergency,Dr. Verma,Cancer,2023-03-15,2023-03-21,6,Emergency,Private,Self-pay,7334,12621,5449,28581,90655,Deceased
+PID0322,Patient_0322,44,Female,B+,Radiology,Dr. Iyer,Fracture,2023-04-02,2023-04-14,12,Referral,Semi-Private,Private,2939,11076,5169,5372,56885,Recovered
+PID0323,Patient_0323,7,Male,A+,ICU,Dr. Sharma,Arthritis,2022-03-19,2022-04-17,29,Referral,Private,Ayushman Bharat,6242,7137,6501,38668,233324,Follow-up Required
+PID0324,Patient_0324,24,Male,AB-,Emergency,Dr. Reddy,Cancer,2023-04-29,2023-05-20,21,Referral,Day Care,CGHS,7825,10160,6206,19070,199761,Deceased
+PID0325,Patient_0325,6,Male,B+,Oncology,Dr. Das,Stroke,2023-01-08,2023-01-25,17,Referral,Day Care,ESI,7703,8923,1349,29243,170466,Deceased
+PID0326,Patient_0326,33,Male,O-,Radiology,Dr. Verma,Fracture,2023-01-03,2023-01-05,2,Elective,ICU,Self-pay,3665,6552,2117,2805,18804,Recovered
+PID0327,Patient_0327,46,Male,AB+,Orthopedics,Dr. Iyer,Pneumonia,2022-02-10,2022-03-03,21,Referral,ICU,Private,7577,4814,4940,35674,204545,Follow-up Required
+PID0328,Patient_0328,14,Female,AB-,ICU,Dr. Singh,Diabetes,2023-11-01,2023-11-30,29,Elective,Day Care,CGHS,3325,8960,3524,23127,132036,Follow-up Required
+PID0329,Patient_0329,26,Male,B+,Oncology,Dr. Patel,Asthma,2022-05-23,2022-06-07,15,Elective,Day Care,CGHS,6771,5100,1932,9846,118443,Transferred
+PID0330,Patient_0330,47,Female,A+,Orthopedics,Dr. Nair,Migraine,2023-03-01,2023-03-27,26,Emergency,General,ESI,5424,3952,5039,10567,160582,Follow-up Required
+PID0331,Patient_0331,22,Male,AB+,ICU,Dr. Sharma,Arthritis,2023-08-30,2023-09-05,6,Referral,Day Care,CGHS,2703,1416,1562,16925,36121,AMA
+PID0332,Patient_0332,62,Male,B+,Dermatology,Dr. Nair,Migraine,2022-03-29,2022-04-05,7,Referral,Day Care,Private,2897,4094,7002,26920,58295,Transferred
+PID0333,Patient_0333,63,Male,A+,Dermatology,Dr. Das,Fracture,2022-12-17,2023-01-16,30,Emergency,Day Care,Ayushman Bharat,3382,6696,3357,8664,120177,Deceased
+PID0334,Patient_0334,17,Male,A-,Neurology,Dr. Nair,Arthritis,2022-06-03,2022-06-23,20,Elective,Semi-Private,Ayushman Bharat,6413,1139,7390,34827,171616,Follow-up Required
+PID0335,Patient_0335,60,Male,AB-,ICU,Dr. Reddy,Appendicitis,2022-01-02,2022-01-31,29,Elective,Private,Ayushman Bharat,1855,11930,4540,28112,98377,Follow-up Required
+PID0336,Patient_0336,22,Female,O+,Pediatrics,Dr. Nair,Cancer,2022-04-11,2022-04-25,14,Emergency,General,CGHS,2186,5141,5101,35633,76479,Follow-up Required
+PID0337,Patient_0337,71,Female,A-,Cardiology,Dr. Reddy,Cancer,2023-06-20,2023-06-24,4,Emergency,ICU,Ayushman Bharat,7134,13677,2787,26794,71794,AMA
+PID0338,Patient_0338,73,Male,AB+,General Surgery,Dr. Das,Appendicitis,2022-09-25,2022-10-23,28,Referral,Day Care,Self-pay,6512,5014,5775,26047,219172,Transferred
+PID0339,Patient_0339,76,Female,B+,Radiology,Dr. Singh,Pneumonia,2023-01-15,2023-02-02,18,Referral,General,ESI,6232,6141,6542,46235,171094,Deceased
+PID0340,Patient_0340,32,Male,B+,ICU,Dr. Reddy,Appendicitis,2022-06-15,2022-06-19,4,Elective,General,CGHS,6010,10560,5910,44863,85373,Transferred
+PID0341,Patient_0341,81,Male,AB+,General Surgery,Dr. Patel,Fracture,2023-04-28,2023-05-28,30,Elective,Day Care,Ayushman Bharat,3655,4133,3237,5245,122265,AMA
+PID0342,Patient_0342,27,Female,B-,Radiology,Dr. Nair,Hypertension,2023-09-04,2023-09-06,2,Emergency,Day Care,Ayushman Bharat,3152,14435,5581,33957,60277,Follow-up Required
+PID0343,Patient_0343,26,Female,AB+,Cardiology,Dr. Gupta,Cancer,2022-08-26,2022-09-15,20,Elective,ICU,Self-pay,6865,504,1489,5691,144984,Follow-up Required
+PID0344,Patient_0344,6,Female,O-,Orthopedics,Dr. Patel,Asthma,2022-07-25,2022-08-11,17,Elective,Semi-Private,Ayushman Bharat,3830,12397,6997,36642,121146,Transferred
+PID0345,Patient_0345,56,Male,O+,Dermatology,Dr. Sharma,Pneumonia,2023-04-11,2023-05-11,30,Elective,General,Ayushman Bharat,2933,7170,4347,6977,106484,AMA
+PID0346,Patient_0346,78,Female,AB-,Pediatrics,Dr. Nair,Diabetes,2023-07-05,2023-08-01,27,Referral,ICU,Ayushman Bharat,6113,8423,6507,15943,195924,Recovered
+PID0347,Patient_0347,38,Female,O-,Orthopedics,Dr. Reddy,Cancer,2023-05-09,2023-05-13,4,Referral,Day Care,CGHS,7045,11988,2083,20691,62942,AMA
+PID0348,Patient_0348,16,Female,B-,General Surgery,Dr. Gupta,Fracture,2022-09-12,2022-09-22,10,Referral,Private,ESI,6042,3424,4103,20569,88516,Transferred
+PID0349,Patient_0349,30,Female,B+,Oncology,Dr. Verma,Pneumonia,2023-05-26,2023-06-19,24,Emergency,General,CGHS,3193,4255,1861,16364,99112,Deceased
+PID0350,Patient_0350,74,Female,AB-,Cardiology,Dr. Nair,Appendicitis,2023-09-21,2023-09-22,1,Emergency,Day Care,Private,6584,5667,4233,37651,54135,Deceased
+PID0351,Patient_0351,78,Male,O-,Neurology,Dr. Sharma,Asthma,2022-08-16,2022-09-10,25,Elective,Semi-Private,Self-pay,4966,8336,7897,35439,175822,Recovered
+PID0352,Patient_0352,45,Female,O+,Cardiology,Dr. Sharma,Cancer,2023-06-15,2023-06-30,15,Emergency,Day Care,Private,4608,10019,1025,21327,101491,Transferred
+PID0353,Patient_0353,83,Female,O-,Emergency,Dr. Gupta,Stroke,2022-10-03,2022-10-19,16,Elective,Private,Self-pay,5585,7445,1924,27465,126194,Transferred
+PID0354,Patient_0354,78,Male,B+,Oncology,Dr. Patel,Pneumonia,2023-08-09,2023-08-14,5,Referral,Semi-Private,Self-pay,3431,9598,3740,24961,55454,Recovered
+PID0355,Patient_0355,68,Female,O+,Neurology,Dr. Iyer,Asthma,2022-06-30,2022-07-14,14,Referral,Day Care,CGHS,7402,5672,6633,31891,147824,Deceased
+PID0356,Patient_0356,25,Female,O-,Cardiology,Dr. Verma,Pneumonia,2022-04-12,2022-05-05,23,Elective,Private,Private,5403,14245,5359,6311,150184,Follow-up Required
+PID0357,Patient_0357,37,Male,B+,Emergency,Dr. Sharma,Diabetes,2023-07-25,2023-08-24,30,Elective,Private,Private,2493,6252,7305,44537,132884,Follow-up Required
+PID0358,Patient_0358,62,Male,O-,Orthopedics,Dr. Reddy,Arthritis,2023-05-15,2023-06-09,25,Elective,Day Care,Ayushman Bharat,3847,8098,5374,9492,119139,Deceased
+PID0359,Patient_0359,25,Female,AB+,Emergency,Dr. Verma,Appendicitis,2022-03-15,2022-03-18,3,Elective,ICU,Private,4095,11198,2586,46558,72627,Follow-up Required
+PID0360,Patient_0360,57,Female,A-,Neurology,Dr. Mehta,Hypertension,2023-06-18,2023-07-03,15,Emergency,Semi-Private,Self-pay,2524,12423,2122,43386,95791,Recovered
+PID0361,Patient_0361,65,Male,O+,ICU,Dr. Sharma,Hypertension,2022-04-08,2022-04-11,3,Referral,Semi-Private,CGHS,7815,7004,4492,5455,40396,Deceased
+PID0362,Patient_0362,36,Male,A+,Pediatrics,Dr. Nair,Stroke,2022-11-13,2022-11-21,8,Referral,Private,Private,2575,9130,7069,11180,47979,Deceased
+PID0363,Patient_0363,74,Female,AB+,Pediatrics,Dr. Iyer,Migraine,2023-04-24,2023-05-22,28,Referral,Day Care,Private,2606,11929,4617,11602,101116,AMA
+PID0364,Patient_0364,34,Female,A+,Orthopedics,Dr. Nair,Pneumonia,2023-05-09,2023-05-27,18,Emergency,Day Care,ESI,4496,7253,2328,10205,100714,AMA
+PID0365,Patient_0365,73,Female,B-,Cardiology,Dr. Nair,Migraine,2022-10-21,2022-11-06,16,Emergency,Day Care,Private,3954,649,6474,28209,98596,Transferred
+PID0366,Patient_0366,76,Female,AB+,General Surgery,Dr. Reddy,Cancer,2023-02-26,2023-03-27,29,Emergency,Private,CGHS,2837,12213,6238,42335,143059,Deceased
+PID0367,Patient_0367,71,Female,B-,Dermatology,Dr. Singh,Pneumonia,2023-10-03,2023-10-11,8,Emergency,Semi-Private,ESI,6812,12672,4557,17617,89342,AMA
+PID0368,Patient_0368,63,Female,A+,Dermatology,Dr. Nair,Pneumonia,2022-04-24,2022-05-15,21,Emergency,General,Ayushman Bharat,7238,10703,4230,12306,179237,Recovered
+PID0369,Patient_0369,41,Male,A+,Pediatrics,Dr. Mehta,Migraine,2022-07-10,2022-07-14,4,Elective,Semi-Private,Private,7456,634,2107,5911,38476,Deceased
+PID0370,Patient_0370,68,Male,A+,Emergency,Dr. Nair,Hypertension,2022-11-16,2022-12-12,26,Elective,ICU,CGHS,4205,1814,7110,49189,167443,Follow-up Required
+PID0371,Patient_0371,29,Female,AB-,Pediatrics,Dr. Reddy,Hypertension,2023-04-27,2023-05-03,6,Emergency,General,ESI,2499,13085,6054,16315,50448,Deceased
+PID0372,Patient_0372,31,Male,A-,Radiology,Dr. Reddy,Pneumonia,2022-04-07,2022-04-24,17,Elective,ICU,Private,4146,3098,5354,47725,126659,Transferred
+PID0373,Patient_0373,11,Male,O+,Oncology,Dr. Patel,Cancer,2023-01-05,2023-02-03,29,Referral,General,Self-pay,6684,7613,2858,987,205294,Transferred
+PID0374,Patient_0374,79,Male,AB-,Radiology,Dr. Das,Stroke,2022-01-10,2022-01-12,2,Emergency,Day Care,Private,4542,13128,933,16300,39445,Recovered
+PID0375,Patient_0375,24,Female,AB-,ICU,Dr. Patel,Stroke,2022-03-03,2022-03-15,12,Referral,Semi-Private,CGHS,5496,4312,2794,36592,109650,Deceased
+PID0376,Patient_0376,22,Female,B-,Pediatrics,Dr. Sharma,Migraine,2023-01-02,2023-01-26,24,Referral,Semi-Private,Ayushman Bharat,7288,7668,4779,19314,206673,AMA
+PID0377,Patient_0377,64,Female,O+,Pediatrics,Dr. Das,Asthma,2022-11-28,2022-12-22,24,Elective,Day Care,Private,2813,1628,4551,10159,83850,Deceased
+PID0378,Patient_0378,69,Male,O-,General Surgery,Dr. Mehta,Hypertension,2022-01-01,2022-01-26,25,Referral,General,Ayushman Bharat,6576,14538,3182,40645,222765,Deceased
+PID0379,Patient_0379,68,Female,A-,ICU,Dr. Mehta,Arthritis,2022-07-14,2022-07-31,17,Emergency,Day Care,CGHS,3819,5785,3557,42002,116267,Recovered
+PID0380,Patient_0380,9,Female,AB-,Oncology,Dr. Patel,Migraine,2022-05-13,2022-05-19,6,Referral,Day Care,Ayushman Bharat,3069,2117,460,37421,58412,AMA
+PID0381,Patient_0381,33,Female,A+,Dermatology,Dr. Patel,Hypertension,2022-02-20,2022-03-04,12,Elective,Day Care,Self-pay,3209,11243,4225,5240,59216,AMA
+PID0382,Patient_0382,83,Male,B-,Pediatrics,Dr. Iyer,Hypertension,2022-03-01,2022-03-28,27,Referral,General,CGHS,7515,1653,7035,19916,231509,Transferred
+PID0383,Patient_0383,29,Female,A-,Oncology,Dr. Iyer,Cancer,2023-06-29,2023-07-12,13,Referral,Day Care,Private,6169,10745,7961,11724,110627,Deceased
+PID0384,Patient_0384,18,Male,AB-,Neurology,Dr. Mehta,Asthma,2023-11-13,2023-11-27,14,Elective,Private,Ayushman Bharat,4789,8768,2964,43092,121870,AMA
+PID0385,Patient_0385,60,Female,O-,Emergency,Dr. Das,Cancer,2023-01-16,2023-01-30,14,Elective,ICU,Self-pay,6113,9439,1952,24580,121553,Recovered
+PID0386,Patient_0386,81,Male,O-,Cardiology,Dr. Iyer,Stroke,2022-02-05,2022-02-15,10,Emergency,Private,Ayushman Bharat,3972,607,2660,14541,57528,Follow-up Required
+PID0387,Patient_0387,78,Female,O-,Neurology,Dr. Patel,Hypertension,2023-07-24,2023-08-12,19,Referral,Semi-Private,ESI,5271,6327,1478,9070,117024,AMA
+PID0388,Patient_0388,78,Female,B+,General Surgery,Dr. Das,Cancer,2022-11-04,2022-11-07,3,Elective,Day Care,CGHS,7515,1764,6127,21279,51715,Follow-up Required
+PID0389,Patient_0389,9,Female,AB+,Dermatology,Dr. Reddy,Fracture,2023-10-20,2023-10-30,10,Elective,General,ESI,7890,1416,7751,21914,109981,Follow-up Required
+PID0390,Patient_0390,85,Male,O-,General Surgery,Dr. Sharma,Pneumonia,2022-01-12,2022-02-02,21,Referral,Semi-Private,ESI,5795,1174,2815,35384,161068,Recovered
+PID0391,Patient_0391,55,Female,AB+,Radiology,Dr. Das,Arthritis,2023-11-21,2023-12-15,24,Emergency,Semi-Private,Private,5634,1975,2019,28307,167517,Recovered
+PID0392,Patient_0392,11,Male,B+,ICU,Dr. Reddy,Pneumonia,2023-05-03,2023-05-22,19,Elective,Day Care,ESI,2196,7029,4310,28474,81537,Deceased
+PID0393,Patient_0393,78,Male,O+,Oncology,Dr. Iyer,Arthritis,2023-02-09,2023-03-02,21,Elective,Private,Ayushman Bharat,7526,9089,2217,15880,185232,Recovered
+PID0394,Patient_0394,57,Male,O+,General Surgery,Dr. Gupta,Appendicitis,2022-04-26,2022-05-18,22,Emergency,Private,Ayushman Bharat,3060,5754,3022,38920,115016,Deceased
+PID0395,Patient_0395,61,Male,A-,Cardiology,Dr. Verma,Cancer,2023-10-01,2023-10-06,5,Referral,General,ESI,7114,6624,1477,49658,93329,Follow-up Required
+PID0396,Patient_0396,41,Female,B-,Cardiology,Dr. Gupta,Fracture,2022-06-01,2022-06-29,28,Referral,Day Care,ESI,3999,7873,4059,1490,125394,Transferred
+PID0397,Patient_0397,38,Male,AB+,ICU,Dr. Nair,Arthritis,2023-07-14,2023-07-31,17,Referral,Day Care,CGHS,7479,2815,5894,45793,181645,AMA
+PID0398,Patient_0398,41,Male,AB+,Oncology,Dr. Das,Pneumonia,2022-06-24,2022-06-26,2,Referral,Private,Private,1934,8117,5563,546,18094,Recovered
+PID0399,Patient_0399,54,Female,A-,Oncology,Dr. Reddy,Asthma,2022-01-20,2022-01-30,10,Emergency,Semi-Private,Ayushman Bharat,7313,2131,7604,20673,103538,Deceased
+PID0400,Patient_0400,7,Male,A+,Cardiology,Dr. Verma,Asthma,2023-07-29,2023-08-28,30,Elective,Private,Private,3997,5965,4213,25781,155869,AMA
+PID0401,Patient_0401,40,Male,B+,Cardiology,Dr. Singh,Diabetes,2022-08-30,2022-09-16,17,Elective,ICU,ESI,1741,9592,7975,18362,65526,Recovered
+PID0402,Patient_0402,83,Female,AB-,Oncology,Dr. Reddy,Cancer,2023-01-27,2023-02-13,17,Referral,Semi-Private,ESI,6193,3002,3693,20472,132448,Transferred
+PID0403,Patient_0403,30,Male,O-,Neurology,Dr. Singh,Asthma,2023-08-18,2023-09-05,18,Emergency,Day Care,Ayushman Bharat,2607,7546,7646,9512,71630,Recovered
+PID0404,Patient_0404,23,Female,B+,Cardiology,Dr. Gupta,Diabetes,2022-07-08,2022-07-19,11,Emergency,General,ESI,4868,5470,3829,48864,111711,Transferred
+PID0405,Patient_0405,83,Male,B-,Dermatology,Dr. Singh,Arthritis,2022-01-27,2022-02-21,25,Referral,General,Private,6145,10532,2091,39083,205331,Recovered
+PID0406,Patient_0406,69,Female,B+,Dermatology,Dr. Nair,Appendicitis,2023-05-04,2023-05-09,5,Emergency,Semi-Private,ESI,3007,14461,3374,32207,65077,Recovered
+PID0407,Patient_0407,6,Male,A-,Pediatrics,Dr. Reddy,Cancer,2023-02-23,2023-03-20,25,Emergency,ICU,Ayushman Bharat,7581,11499,1861,49661,252546,Deceased
+PID0408,Patient_0408,63,Female,O-,Oncology,Dr. Reddy,Diabetes,2022-11-29,2022-12-27,28,Elective,Day Care,Ayushman Bharat,7858,1185,5180,48190,274579,Follow-up Required
+PID0409,Patient_0409,9,Male,AB+,ICU,Dr. Patel,Migraine,2023-07-04,2023-07-21,17,Referral,General,Ayushman Bharat,5242,14049,7390,2779,113332,Deceased
+PID0410,Patient_0410,85,Female,AB-,Cardiology,Dr. Verma,Pneumonia,2023-06-13,2023-07-08,25,Emergency,ICU,Private,5100,7021,7444,19959,161924,Follow-up Required
+PID0411,Patient_0411,71,Male,B+,Neurology,Dr. Nair,Migraine,2022-02-25,2022-03-20,23,Elective,ICU,Private,2240,12339,4301,7416,75576,Deceased
+PID0412,Patient_0412,63,Male,A-,Dermatology,Dr. Verma,Migraine,2022-01-26,2022-02-01,6,Emergency,General,Self-pay,2238,4597,2854,45332,66211,AMA
+PID0413,Patient_0413,54,Male,O-,ICU,Dr. Das,Stroke,2022-03-29,2022-04-15,17,Referral,Semi-Private,ESI,4602,9516,3317,2877,93944,Transferred
+PID0414,Patient_0414,11,Male,A-,General Surgery,Dr. Singh,Pneumonia,2022-07-03,2022-07-28,25,Emergency,Semi-Private,CGHS,7481,13093,3855,18925,222898,Follow-up Required
+PID0415,Patient_0415,63,Male,B-,Radiology,Dr. Nair,Asthma,2022-09-17,2022-09-18,1,Referral,ICU,Self-pay,1547,10461,7431,32339,51778,Deceased
+PID0416,Patient_0416,81,Male,A+,Dermatology,Dr. Sharma,Cancer,2023-03-29,2023-04-01,3,Emergency,Semi-Private,CGHS,5983,5056,5277,41198,69480,AMA
+PID0417,Patient_0417,9,Female,B+,Dermatology,Dr. Das,Pneumonia,2022-02-07,2022-02-12,5,Emergency,Private,Ayushman Bharat,4212,1936,601,7136,30733,Follow-up Required
+PID0418,Patient_0418,76,Female,O-,Neurology,Dr. Nair,Arthritis,2023-08-10,2023-09-05,26,Elective,General,Self-pay,4450,1087,962,19614,137363,Follow-up Required
+PID0419,Patient_0419,65,Male,B-,Neurology,Dr. Patel,Pneumonia,2022-03-08,2022-03-18,10,Referral,General,CGHS,4196,9135,3589,34383,89067,Follow-up Required
+PID0420,Patient_0420,16,Female,O-,Radiology,Dr. Das,Pneumonia,2023-10-07,2023-10-24,17,Emergency,Day Care,Ayushman Bharat,4998,10475,7145,20741,123327,Deceased
+PID0421,Patient_0421,85,Male,A+,Radiology,Dr. Nair,Stroke,2023-06-17,2023-07-11,24,Emergency,General,Self-pay,6492,4312,6004,19037,185161,Recovered
+PID0422,Patient_0422,83,Male,A+,General Surgery,Dr. Reddy,Hypertension,2022-08-01,2022-08-27,26,Referral,Semi-Private,Private,4234,6228,4790,41779,162881,AMA
+PID0423,Patient_0423,43,Female,O-,ICU,Dr. Iyer,Appendicitis,2022-03-11,2022-03-21,10,Elective,Day Care,Ayushman Bharat,7783,600,1132,44946,124508,Recovered
+PID0424,Patient_0424,47,Male,AB-,Emergency,Dr. Nair,Migraine,2022-06-29,2022-07-06,7,Referral,Private,Self-pay,1791,11078,1312,31555,56482,Deceased
+PID0425,Patient_0425,71,Female,O-,Pediatrics,Dr. Das,Appendicitis,2022-02-27,2022-03-26,27,Emergency,Semi-Private,Private,6048,9279,353,13648,186576,Recovered
+PID0426,Patient_0426,85,Male,O+,ICU,Dr. Mehta,Arthritis,2022-12-14,2022-12-27,13,Referral,Private,CGHS,6461,6882,1735,39006,131616,AMA
+PID0427,Patient_0427,68,Male,A-,Oncology,Dr. Gupta,Migraine,2023-02-28,2023-03-03,3,Elective,General,ESI,3979,4041,4501,19812,40291,Recovered
+PID0428,Patient_0428,8,Female,O-,Radiology,Dr. Iyer,Stroke,2023-03-31,2023-04-17,17,Emergency,General,Ayushman Bharat,3058,6072,7766,31684,97508,Transferred
+PID0429,Patient_0429,9,Male,O-,Radiology,Dr. Reddy,Asthma,2022-07-30,2022-08-23,24,Elective,General,CGHS,2448,567,2747,2885,64951,Follow-up Required
+PID0430,Patient_0430,44,Male,O+,Cardiology,Dr. Das,Pneumonia,2023-11-06,2023-11-30,24,Elective,Day Care,Private,6733,3938,2828,13143,181501,Deceased
+PID0431,Patient_0431,39,Male,B-,Neurology,Dr. Mehta,Pneumonia,2023-11-19,2023-11-23,4,Referral,Private,Ayushman Bharat,2437,749,5303,36675,52475,AMA
+PID0432,Patient_0432,41,Female,A+,Dermatology,Dr. Verma,Stroke,2022-10-05,2022-10-10,5,Emergency,General,Self-pay,2083,5601,5223,22199,43438,Recovered
+PID0433,Patient_0433,11,Female,O-,Orthopedics,Dr. Reddy,Diabetes,2022-04-19,2022-05-02,13,Elective,Private,ESI,2966,12045,5083,38846,94532,Follow-up Required
+PID0434,Patient_0434,64,Female,AB-,Dermatology,Dr. Mehta,Fracture,2022-03-22,2022-04-21,30,Elective,Semi-Private,ESI,7222,8172,996,29857,255685,Transferred
+PID0435,Patient_0435,51,Female,AB-,General Surgery,Dr. Mehta,Appendicitis,2023-09-24,2023-10-03,9,Emergency,General,Self-pay,7961,14603,7428,21283,114963,Recovered
+PID0436,Patient_0436,64,Male,AB+,Neurology,Dr. Singh,Appendicitis,2022-12-26,2023-01-11,16,Referral,General,Private,6451,9915,1243,33288,147662,Follow-up Required
+PID0437,Patient_0437,43,Male,B+,ICU,Dr. Nair,Diabetes,2023-10-28,2023-10-31,3,Elective,ICU,CGHS,6337,7273,2154,40689,69127,AMA
+PID0438,Patient_0438,80,Male,B+,General Surgery,Dr. Reddy,Arthritis,2022-08-02,2022-08-29,27,Referral,General,Ayushman Bharat,7949,6106,4660,45490,270879,Deceased
+PID0439,Patient_0439,81,Female,AB+,Radiology,Dr. Gupta,Asthma,2022-04-28,2022-05-17,19,Emergency,Day Care,CGHS,2299,13968,3847,11545,73041,Follow-up Required
+PID0440,Patient_0440,68,Male,B+,Cardiology,Dr. Patel,Cancer,2023-01-24,2023-02-04,11,Referral,Semi-Private,Self-pay,2638,10015,7599,49478,96110,Follow-up Required
+PID0441,Patient_0441,83,Female,O+,Dermatology,Dr. Nair,Cancer,2022-10-26,2022-11-08,13,Elective,Private,CGHS,3184,11665,7387,20748,81192,Follow-up Required
+PID0442,Patient_0442,70,Male,A+,General Surgery,Dr. Mehta,Pneumonia,2022-01-09,2022-01-29,20,Referral,Day Care,Private,2011,6549,7581,35971,90321,Recovered
+PID0443,Patient_0443,8,Female,AB+,Oncology,Dr. Reddy,Arthritis,2022-10-16,2022-11-13,28,Elective,ICU,Ayushman Bharat,4729,10743,2806,46646,192607,Transferred
+PID0444,Patient_0444,65,Female,B+,Neurology,Dr. Verma,Asthma,2023-11-10,2023-11-16,6,Elective,Semi-Private,ESI,4650,14317,7773,23611,73601,Recovered
+PID0445,Patient_0445,7,Female,AB-,Neurology,Dr. Nair,Diabetes,2022-03-15,2022-04-05,21,Referral,Day Care,Self-pay,2612,1887,1324,42090,100153,Follow-up Required
+PID0446,Patient_0446,70,Female,A+,General Surgery,Dr. Iyer,Migraine,2022-07-04,2022-07-19,15,Referral,ICU,ESI,4651,6321,2049,12176,90311,Follow-up Required
+PID0447,Patient_0447,74,Female,A-,Dermatology,Dr. Gupta,Hypertension,2022-10-03,2022-10-17,14,Referral,ICU,CGHS,1810,9808,4158,46195,85501,Transferred
+PID0448,Patient_0448,40,Female,A-,Radiology,Dr. Iyer,Fracture,2023-06-24,2023-07-22,28,Referral,Day Care,Ayushman Bharat,5787,10495,924,16071,189526,AMA
+PID0449,Patient_0449,48,Female,AB+,ICU,Dr. Sharma,Migraine,2023-09-20,2023-09-22,2,Elective,Private,Private,5219,8899,7622,30751,57710,Transferred
+PID0450,Patient_0450,81,Male,A+,Pediatrics,Dr. Das,Pneumonia,2022-02-06,2022-03-01,23,Referral,Private,Ayushman Bharat,2003,10810,4076,37889,98844,Recovered
+PID0451,Patient_0451,15,Female,O+,Neurology,Dr. Iyer,Fracture,2022-10-21,2022-11-06,16,Elective,General,CGHS,7920,5052,2264,8686,142722,Follow-up Required
+PID0452,Patient_0452,80,Male,AB-,Neurology,Dr. Nair,Appendicitis,2022-06-28,2022-07-28,30,Emergency,Day Care,CGHS,2936,4780,6610,45925,145395,AMA
+PID0453,Patient_0453,81,Female,B+,Neurology,Dr. Nair,Diabetes,2022-03-28,2022-04-02,5,Emergency,Day Care,Private,7810,6777,2149,43297,91273,Recovered
+PID0454,Patient_0454,19,Male,AB+,Cardiology,Dr. Mehta,Migraine,2023-10-20,2023-10-29,9,Referral,ICU,Self-pay,4766,8302,2668,31212,85076,AMA
+PID0455,Patient_0455,60,Male,A-,Cardiology,Dr. Singh,Migraine,2022-05-29,2022-06-15,17,Referral,Private,Self-pay,4629,11616,2786,34750,127845,Follow-up Required
+PID0456,Patient_0456,39,Female,AB-,Emergency,Dr. Singh,Pneumonia,2023-10-30,2023-11-27,28,Referral,Semi-Private,Ayushman Bharat,2305,4683,5560,38284,113067,Transferred
+PID0457,Patient_0457,28,Male,AB+,Emergency,Dr. Iyer,Hypertension,2023-06-17,2023-06-28,11,Emergency,Day Care,CGHS,7011,638,7013,4453,89225,Deceased
+PID0458,Patient_0458,41,Male,A-,Pediatrics,Dr. Verma,Hypertension,2022-12-26,2023-01-03,8,Referral,General,CGHS,1694,10648,953,3727,28880,Follow-up Required
+PID0459,Patient_0459,77,Male,AB-,Neurology,Dr. Patel,Stroke,2022-05-14,2022-05-27,13,Elective,ICU,Private,3575,5326,4025,43285,99111,AMA
+PID0460,Patient_0460,14,Female,B+,Pediatrics,Dr. Sharma,Diabetes,2022-06-15,2022-07-10,25,Elective,General,Self-pay,4683,5950,692,16923,140640,Transferred
+PID0461,Patient_0461,27,Male,AB-,Radiology,Dr. Patel,Stroke,2023-09-17,2023-09-30,13,Referral,Private,CGHS,5928,13094,3732,14312,108202,Recovered
+PID0462,Patient_0462,78,Male,A+,Pediatrics,Dr. Nair,Hypertension,2022-03-16,2022-03-19,3,Referral,ICU,Private,5577,2938,5548,41965,67182,Transferred
+PID0463,Patient_0463,55,Female,AB+,Dermatology,Dr. Sharma,Asthma,2022-12-04,2023-01-02,29,Referral,General,Ayushman Bharat,7296,13131,4219,31335,260269,Transferred
+PID0464,Patient_0464,66,Female,A+,Orthopedics,Dr. Das,Asthma,2022-01-04,2022-01-17,13,Referral,General,Private,4440,5963,5785,19846,89314,Follow-up Required
+PID0465,Patient_0465,63,Male,O+,Pediatrics,Dr. Verma,Stroke,2022-12-15,2022-12-18,3,Referral,ICU,CGHS,6042,1144,3347,43301,65918,AMA
+PID0466,Patient_0466,85,Male,AB-,Radiology,Dr. Verma,Stroke,2023-05-14,2023-05-17,3,Elective,General,Ayushman Bharat,1792,3663,407,47168,56614,AMA
+PID0467,Patient_0467,62,Male,AB+,Cardiology,Dr. Sharma,Appendicitis,2023-05-27,2023-06-14,18,Emergency,Semi-Private,Ayushman Bharat,1959,6033,6653,47252,95200,Deceased
+PID0468,Patient_0468,73,Female,A+,Neurology,Dr. Das,Cancer,2023-11-26,2023-12-24,28,Elective,Day Care,CGHS,2090,1104,6224,9279,75127,Transferred
+PID0469,Patient_0469,6,Male,A-,Neurology,Dr. Sharma,Pneumonia,2023-10-27,2023-11-01,5,Emergency,ICU,Ayushman Bharat,2297,7974,5207,11186,35852,Follow-up Required
+PID0470,Patient_0470,30,Male,O-,General Surgery,Dr. Gupta,Diabetes,2022-08-14,2022-08-17,3,Emergency,General,Ayushman Bharat,4156,2479,5804,37746,58497,Transferred
+PID0471,Patient_0471,20,Male,AB-,Pediatrics,Dr. Mehta,Diabetes,2022-12-10,2022-12-13,3,Emergency,Day Care,CGHS,2876,11908,3230,36268,60034,Transferred
+PID0472,Patient_0472,85,Male,A+,Dermatology,Dr. Reddy,Stroke,2022-04-13,2022-05-09,26,Emergency,General,Ayushman Bharat,1628,14911,4189,5290,66718,AMA
+PID0473,Patient_0473,65,Female,B-,Neurology,Dr. Verma,Stroke,2023-03-03,2023-03-26,23,Emergency,Day Care,CGHS,6741,4939,4485,29518,193985,Follow-up Required
+PID0474,Patient_0474,68,Male,B-,Dermatology,Dr. Patel,Pneumonia,2022-07-04,2022-07-27,23,Emergency,Day Care,CGHS,4349,7361,237,36550,144175,Follow-up Required
+PID0475,Patient_0475,74,Female,A+,ICU,Dr. Verma,Migraine,2023-01-06,2023-02-03,28,Emergency,General,ESI,7810,10763,5601,13638,248682,Deceased
+PID0476,Patient_0476,25,Female,AB-,Cardiology,Dr. Sharma,Appendicitis,2023-05-25,2023-05-31,6,Emergency,General,CGHS,3835,3933,3760,16474,47177,Follow-up Required
+PID0477,Patient_0477,8,Female,AB+,Radiology,Dr. Iyer,Fracture,2022-06-30,2022-07-06,6,Emergency,Private,ESI,2080,4355,6109,29151,52095,Recovered
+PID0478,Patient_0478,17,Female,A+,Oncology,Dr. Reddy,Cancer,2022-11-30,2022-12-08,8,Elective,Semi-Private,ESI,4576,4115,802,30866,72391,Follow-up Required
+PID0479,Patient_0479,54,Female,B-,Emergency,Dr. Mehta,Migraine,2023-04-11,2023-04-17,6,Elective,Semi-Private,CGHS,7396,3681,5377,23500,76934,Follow-up Required
+PID0480,Patient_0480,22,Male,O+,Orthopedics,Dr. Nair,Migraine,2022-03-03,2022-03-12,9,Referral,Semi-Private,Ayushman Bharat,4926,3304,6428,22516,76582,Transferred
+PID0481,Patient_0481,34,Female,AB-,Orthopedics,Dr. Reddy,Asthma,2023-08-15,2023-09-02,18,Elective,General,Self-pay,5507,14626,1973,38769,154494,Transferred
+PID0482,Patient_0482,60,Female,A+,Dermatology,Dr. Verma,Arthritis,2022-09-11,2022-09-22,11,Emergency,ICU,Ayushman Bharat,2720,9899,7558,332,47709,Recovered
+PID0483,Patient_0483,55,Male,AB+,Radiology,Dr. Patel,Migraine,2023-03-12,2023-03-29,17,Emergency,Semi-Private,Private,5557,4440,880,36601,136390,AMA
+PID0484,Patient_0484,16,Male,AB-,Cardiology,Dr. Nair,Pneumonia,2022-09-02,2022-09-23,21,Elective,Semi-Private,Self-pay,2825,12022,3962,37380,112689,Transferred
+PID0485,Patient_0485,64,Female,AB+,Cardiology,Dr. Patel,Diabetes,2023-01-15,2023-02-05,21,Elective,Day Care,Ayushman Bharat,7158,5954,4549,2143,162964,Follow-up Required
+PID0486,Patient_0486,15,Male,AB+,Dermatology,Dr. Gupta,Hypertension,2022-08-01,2022-08-27,26,Elective,ICU,Ayushman Bharat,5716,11553,3181,3379,166729,Recovered
+PID0487,Patient_0487,27,Female,B-,ICU,Dr. Patel,Asthma,2023-01-10,2023-01-22,12,Referral,General,Self-pay,7310,13174,1877,9070,111841,Follow-up Required
+PID0488,Patient_0488,33,Male,A-,Emergency,Dr. Gupta,Pneumonia,2022-08-03,2022-08-28,25,Elective,Private,Self-pay,5625,11644,3664,18162,174095,Deceased
+PID0489,Patient_0489,20,Male,B-,Radiology,Dr. Iyer,Asthma,2023-05-29,2023-06-15,17,Elective,General,CGHS,3894,7905,5286,24126,103515,Deceased
+PID0490,Patient_0490,14,Male,B-,Orthopedics,Dr. Mehta,Pneumonia,2022-07-03,2022-07-13,10,Referral,General,Private,2417,11920,1412,32527,70029,Deceased
+PID0491,Patient_0491,21,Female,B-,Radiology,Dr. Gupta,Diabetes,2023-11-30,2023-12-18,18,Emergency,General,ESI,5136,12586,5481,1407,111922,Follow-up Required
+PID0492,Patient_0492,57,Female,AB-,Dermatology,Dr. Gupta,Appendicitis,2023-10-23,2023-11-03,11,Elective,Day Care,ESI,5482,10221,5654,45669,121846,AMA
+PID0493,Patient_0493,38,Male,O-,Oncology,Dr. Nair,Appendicitis,2022-06-25,2022-07-21,26,Elective,ICU,ESI,3860,13111,7126,3101,123698,Follow-up Required
+PID0494,Patient_0494,73,Male,B+,Pediatrics,Dr. Mehta,Stroke,2022-06-14,2022-07-07,23,Emergency,General,CGHS,7300,11851,7611,43670,231032,AMA
+PID0495,Patient_0495,61,Female,O-,Pediatrics,Dr. Gupta,Stroke,2023-08-12,2023-08-17,5,Emergency,Private,Self-pay,3180,9715,5992,2273,33880,Follow-up Required
+PID0496,Patient_0496,43,Female,B+,Orthopedics,Dr. Sharma,Diabetes,2022-06-16,2022-07-04,18,Emergency,Day Care,Ayushman Bharat,5591,13091,1390,30018,145137,AMA
+PID0497,Patient_0497,42,Female,O-,Radiology,Dr. Singh,Arthritis,2023-10-25,2023-11-17,23,Referral,General,Self-pay,6963,2909,6750,37043,206851,Recovered
+PID0498,Patient_0498,75,Female,O-,Orthopedics,Dr. Singh,Hypertension,2022-05-23,2022-06-14,22,Emergency,Private,CGHS,4790,10617,7088,14441,137526,Follow-up Required
+PID0499,Patient_0499,79,Female,A-,ICU,Dr. Verma,Pneumonia,2023-10-19,2023-10-26,7,Referral,ICU,ESI,3103,869,884,35285,58759,Deceased
+PID0500,Patient_0500,82,Female,AB+,ICU,Dr. Sharma,Appendicitis,2022-11-22,2022-12-12,20,Elective,General,Private,4756,2923,6065,28025,132133,AMA
